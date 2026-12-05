@@ -1,0 +1,35 @@
+{
+  "queries": {
+    "mirvetuximab_soravtansine_elahere": {
+      "chains": [
+        {
+          "molecule_type": "protein",
+          "chain_ids": "H",
+          "sequence": "QVQLVQSGAEVVKPGASVKISCKASGYTFTGYFMNWVKQSPGQSLEWIGRIHPYDGDTFYNQKFQGKATLTVDKSSNTAHMELLSLTSEDFAVYYCTRYDGSRAMDYWGQGTTVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSRDELTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPG",
+          "description": "Mirvetuximab soravtansine (Elahere) - heavy chain variable region (VH)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": "L",
+          "sequence": "DIVLTQSPLSLAVSLGQPAIISCKASQSVSFAGTSLMHWYHQKPGQQPRLLIYRASNLEAGVPDRFSGSGSKTDFTLTISPVEAEDAATYYCQQSREYPYTFGGGTKLEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+          "description": "Mirvetuximab soravtansine (Elahere) - light chain variable region (VL)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": "T",
+          "sequence": "MAQRMTTQLLLLLVWVAVVGEAQTRIAWARTELLNVCMNAKHHKEKPGPEDKLHEQCRPWRKNACCSTNTSQEAHKDVSYLYRFNWNHCGEMAPACKRHFIQDTCLYECSPNLGPWIQQVDQSWRKERVLNVPLCKEDCEQWWEDCRTSYTCKSNWHKGWNWTSGFNKCAVGAACQPFHFYFPTPTVLCNEIWTHSYKVSNYSRGSGRCIQMWFDPAQGNPNEEVARFYAAAMSGAGPWAAWPFLLSLALMLLWLLS",
+          "description": "FRalpha_FOLR1 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "telisotuzumab_vedotin_emrelis": {
+            "query_name": "telisotuzumab_vedotin_emrelis",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Telisotuzumab vedotin (Emrelis) - heavy chain variable region (VH)",
+                    "sequence": "QVQLVQSGAEVKKPGASVKVSCKASGYIFTAYTMHWVRQAPGQGLEWMGWIKPNNGLANYAQKFQGRVTMTRDTSISTAYMELSRLRSDDTAVYYCARSEITTEFDYWGQGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKRVEPKSCDCHCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPG",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T222429251533Z-2b1a0f7b/paired/3b3cf1d128ebe040f9a8ce10ccd2a8d7f3e4529a09ebe9f6415ec5f675c61c23/eedeab42655ae33050a449a40d2200e268ef23da36e37dea2508b2c5d1c12e8a.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T222429251533Z-2b1a0f7b/main/eedeab42655ae33050a449a40d2200e268ef23da36e37dea2508b2c5d1c12e8a.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T222429251533Z-2b1a0f7b/template_cache/seq-eedeab42655ae33050a449a40d2200e268ef23da36e37dea2508b2c5d1c12e8a.aln-f97e85fd8735ff41d75a252c5ecfab56633dba60ee2fff29eefaa098c15a77b4.npz",
+                    "template_entry_chain_ids": [
+                        "1igt_B",
+                        "6gfe_A",
+                        "6gfe_B",
+                        "6hyg_A",
+                        "7kkh_B",
+                        "2gcy_B",
+                        "6foe_C",
+                        "5veb_C",
+                        "7d0c_D",
+                        "6b6z_B",
+                        "4xgz_O",
+                        "6xc7_D",
+                        "4oqt_C",
+                        "5bvj_H",
+                        "6o25_E",
+                        "7lka_C",
+                        "5hi3_C",
+                        "7zf4_B",
+                        "2nz9_F",
+                        "4g6j_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Telisotuzumab vedotin (Emrelis) - light chain variable region (VL)",
+                    "sequence": "DIVMTQSPDSLAVSLGERATINCKSSESVDSYANSFLHWYQQKPGQPPKLLIYRASTRESGVPDRFSGSGSGTDFTLTISSLQAEDVAVYYCQQSKEDPLTFGGGTKVEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T222429251533Z-2b1a0f7b/paired/3b3cf1d128ebe040f9a8ce10ccd2a8d7f3e4529a09ebe9f6415ec5f675c61c23/622677d48e17872dddb37711beade969cb89abea6078be64cf623d5bb971a910.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T222429251533Z-2b1a0f7b/main/622677d48e17872dddb37711beade969cb89abea6078be64cf623d5bb971a910.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T222429251533Z-2b1a0f7b/template_cache/seq-622677d48e17872dddb37711beade969cb89abea6078be64cf623d5bb971a910.aln-c56eca732be744ca086baf4ca195142bbb2eeef9b7f2ced301b2b302a3a0d618.npz",
+                    "template_entry_chain_ids": [
+                        "4x7t_D",
+                        "4hs6_D",
+                        "6m3c_K",
+                        "8il3_A",
+                        "6al4_A",
+                        "7q4q_C",
+                        "6tco_A",
+                        "8d54_B",
+                        "5fb8_A",
+                        "6tcq_B",
+                        "4hs8_C",
+                        "3qrg_A",
+                        "5nb5_C",
+                        "7o30_A",
+                        "7umm_G",
+                        "7kn3_F",
+                        "7uzc_F",
+                        "5i1l_C",
+                        "7czx_E",
+                        "7k9z_C"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "cMet_MET - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MKAPAVLAPGILVLLFTLVQRSNGECKEALAKSEMNVNMKYQLPNFTAETPIQNVILHEHHIFLGATNYIYVLNEEDLQKVAEYKTGPVLEHPDCFPCQDCSSKANLSGGVWKDNINMALVVDTYYDDQLISCGSVNRGTCQRHVFPHNHTADIQSEVHCIFSPQIEEPSQCPDCVVSALGAKVLSSVKDRFINFFVGNTINSSYFPDHPLHSISVRRLKETKDGFMFLTDQSYIDVLPEFRDSYPIKYVHAFESNNFIYFLTVQRETLDAQTFHTRIIRFCSINSGLHSYMEMPLECILTEKRKKRSTKKEVFNILQAAYVSKPGAQLARQIGASLNDDILFGVFAQSKPDSAEPMDRSAMCAFPIKYVNDFFNKIVNKNNVRCLQHFYGPNHEHCFNRTLLRNSSGCEARRDEYRTEFTTALQRVDLFMGQFSEVLLTSISTFIKGDLTIANLGTSEGRFMQVVVSRSGPSTPHVNFLLDSHPVSPEVIVEHTLNQNGYTLVITGKKITKIPLNGLGCRHFQSCSQCLSAPPFVQCGWCHDKCVRSEECLSGTWTQQICLPAIYKVFPNSAPLEGGTRLTICGWDFGFRRNNKFDLKKTRVLLGNESCTLTLSESTMNTLKCTVGPAMNKHFNMSIIISNGHGTTQYSTFSYVDPVITSISPKYGPMAGGTLLTLTGNYLNSGNSRHISIGGKTCTLKSVSNSILECYTPAQTISTEFAVKLKIDLANRETSIFSYREDPIVYEIHPTKSFISGGSTITGVGKNLNSVSVPRMVINVHEAGRNFTVACQHRSNSEIICCTTPSLQQLNLQLPLKTKAFFMLDGILSKYFDLIYVHNPVFKPFEKPVMISMGNENVLEIKGNDIDPEAVKGEVLKVGNKSCENIHLHSEAVLCTVPNDLLKLNSELNIEWKQAISSTVLGKVIVQPDQNFTGLIAGVVSISTALLLLLGFFLWLKKRKQIKDLGSELVRYDARVHTPHLDRLVSARSVSPTTEMVSNESVDYRATFPEDQFPNSSQNGSCRQVQYPLTDMSPILTSGDSDISSPLLQNTVHIDLSALNPELVQAVQHVVIGPSSLIVHFNEVIGRGHFGCVYHGTLLDNDGKKIHCAVKSLNRITDIGEVSQFLTEGIIMKDFSHPNVLSLLGICLRSEGSPLVVLPYMKHGDLRNFIRNETHNPTVKDLIGFGLQVAKGMKYLASKKFVHRDLAARNCMLDEKFTVKVADFGLARDMYDKEYYSVHNKTGAKLPVKWMALESLQTQKFTTKSDVWSFGVLLWELMTRGAPPYPDVNTFDITVYLLQGRRLLQPEYCPDPLYEVMLKCWHPKAEMRPSFSELVSRISAIFSTFIGEHYVHVNATYVNVKCVAPYPSLLSSEDNADDEVDTRPASFWETS",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T222429251533Z-2b1a0f7b/paired/3b3cf1d128ebe040f9a8ce10ccd2a8d7f3e4529a09ebe9f6415ec5f675c61c23/cc24e8701a5717fd1fa418174adb3b6cbaeae8a76f78b33a995f44c5bb394056.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T222429251533Z-2b1a0f7b/main/cc24e8701a5717fd1fa418174adb3b6cbaeae8a76f78b33a995f44c5bb394056.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T222429251533Z-2b1a0f7b/template_cache/seq-cc24e8701a5717fd1fa418174adb3b6cbaeae8a76f78b33a995f44c5bb394056.aln-281856d88bee55eac17dca784cb29cca4fb2e9fecc86ffd87c6f76047143f6ad.npz",
+                    "template_entry_chain_ids": [
+                        "6gcu_D",
+                        "2uzy_B",
+                        "6wvz_C",
+                        "1shy_B",
+                        "4k3j_B",
+                        "6i04_A",
+                        "3al8_B",
+                        "3dkc_A",
+                        "3al9_A",
+                        "3oky_A",
+                        "2g15_A",
+                        "5dg5_A",
+                        "3r7o_A",
+                        "1r0p_A",
+                        "3cth_A",
+                        "3vw8_A",
+                        "3zcl_A",
+                        "4mxc_A",
+                        "4xmo_A",
+                        "6ubw_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

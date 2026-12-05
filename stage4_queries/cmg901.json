@@ -1,0 +1,35 @@
+{
+  "queries": {
+    "cmg901": {
+      "chains": [
+        {
+          "molecule_type": "protein",
+          "chain_ids": "H",
+          "sequence": "QVQLQESGPGLVKPSETLSLTCTVSGGSISSNYAWNWIRQPPGKGLEWIGYIYYSGNTNYNPSLKSRVTISRDTSKNQFSLKLSSVTAADTAVYYCATSYYGNSFIYWGQGTLVTVSS",
+          "description": "CMG901 - heavy chain variable region (VH)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": "L",
+          "sequence": "DIVMTQSPDSLAVSLGERATINCKSSQSLLNSGNQKNYLTWYQQKPGQPPKLLIYWASTRESGVPDRFSGSGSGTDFTLTISSLQAEDVAVYYCQNAYSFPWTFGQGTKVEIK",
+          "description": "CMG901 - light chain variable region (VL)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": "T",
+          "sequence": "MSTTTCQVVAFLLSILGLAGCIAATGMDMWSTQDLYDNPVTSVFQYEGLWRSCVRQSSGFTECRPYFTILGLPAMLQAVRALMIVGIVLGAIGLLVSIFALKCIRIGSMEDSAKANMTLTSGIMFIVSGLCAIAGVSVFANMLVTNFWMSTANMYTGMGGMVQTVQTRYTFGAALFVGWVAGGLTLIGGVMMCIACRGLAPEETNYKAVSYHASGHSVAYKPGGFKASTGFGSNTKNKKIYDGGARTEDEVQSYPSKHDYV",
+          "description": "Claudin18.2 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        }
+      ]
+    }
+  }
+}

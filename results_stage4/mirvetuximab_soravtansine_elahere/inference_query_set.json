@@ -1,0 +1,146 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "mirvetuximab_soravtansine_elahere": {
+            "query_name": "mirvetuximab_soravtansine_elahere",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Mirvetuximab soravtansine (Elahere) - heavy chain variable region (VH)",
+                    "sequence": "QVQLVQSGAEVVKPGASVKISCKASGYTFTGYFMNWVKQSPGQSLEWIGRIHPYDGDTFYNQKFQGKATLTVDKSSNTAHMELLSLTSEDFAVYYCTRYDGSRAMDYWGQGTTVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSRDELTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPG",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210117398008Z-8b2de605/paired/3c0ad8e41e91be99e65f8906dcfa4ec8d32d924f108aa7f2a4d0c9acd2d039f6/8d59e652b30d7ed0230f98b8a4478df121643579493aa266e9a66942b1d1dcaf.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210117398008Z-8b2de605/main/8d59e652b30d7ed0230f98b8a4478df121643579493aa266e9a66942b1d1dcaf.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T210117398008Z-8b2de605/template_cache/seq-8d59e652b30d7ed0230f98b8a4478df121643579493aa266e9a66942b1d1dcaf.aln-c4332998429f39d0e0627a11f7e7eff867bf2e228da43c08117a93a292ddfa81.npz",
+                    "template_entry_chain_ids": [
+                        "1igt_B",
+                        "6gfe_A",
+                        "6gfe_B",
+                        "6hyg_A",
+                        "7kkh_B",
+                        "2gcy_B",
+                        "6foe_C",
+                        "5veb_C",
+                        "4xgz_O",
+                        "6b6z_B",
+                        "6xc7_D",
+                        "7d0c_D",
+                        "5wuv_B",
+                        "6df2_E",
+                        "4oqt_C",
+                        "2nz9_F",
+                        "5bvj_H",
+                        "7uel_A",
+                        "7u0q_G",
+                        "6uj9_E"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Mirvetuximab soravtansine (Elahere) - light chain variable region (VL)",
+                    "sequence": "DIVLTQSPLSLAVSLGQPAIISCKASQSVSFAGTSLMHWYHQKPGQQPRLLIYRASNLEAGVPDRFSGSGSKTDFTLTISPVEAEDAATYYCQQSREYPYTFGGGTKLEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210117398008Z-8b2de605/paired/3c0ad8e41e91be99e65f8906dcfa4ec8d32d924f108aa7f2a4d0c9acd2d039f6/6b575476ddfd0ab053ee1062c78208a461113b22621008803f23804c3aa05422.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210117398008Z-8b2de605/main/6b575476ddfd0ab053ee1062c78208a461113b22621008803f23804c3aa05422.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T210117398008Z-8b2de605/template_cache/seq-6b575476ddfd0ab053ee1062c78208a461113b22621008803f23804c3aa05422.aln-54ed1419fdaf8149ba16d669afdf1c4bfba6321d2603fa229b23ab1c4a6e1805.npz",
+                    "template_entry_chain_ids": [
+                        "6al4_A",
+                        "4hs6_D",
+                        "7umm_G",
+                        "7q4q_C",
+                        "4i77_B",
+                        "8d54_B",
+                        "6m3c_K",
+                        "6tco_A",
+                        "7o30_A",
+                        "6tcq_B",
+                        "3qrg_A",
+                        "8il3_A",
+                        "5nb5_C",
+                        "1za6_G",
+                        "4hs8_C",
+                        "7k9z_C",
+                        "7kn3_F",
+                        "5g64_E",
+                        "7uzc_F",
+                        "7o31_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "FRalpha_FOLR1 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MAQRMTTQLLLLLVWVAVVGEAQTRIAWARTELLNVCMNAKHHKEKPGPEDKLHEQCRPWRKNACCSTNTSQEAHKDVSYLYRFNWNHCGEMAPACKRHFIQDTCLYECSPNLGPWIQQVDQSWRKERVLNVPLCKEDCEQWWEDCRTSYTCKSNWHKGWNWTSGFNKCAVGAACQPFHFYFPTPTVLCNEIWTHSYKVSNYSRGSGRCIQMWFDPAQGNPNEEVARFYAAAMSGAGPWAAWPFLLSLALMLLWLLS",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210117398008Z-8b2de605/paired/3c0ad8e41e91be99e65f8906dcfa4ec8d32d924f108aa7f2a4d0c9acd2d039f6/32c0a619bf0594c065d065d7e221ae2f11c85a62b9d2c5337b44f3930ba58400.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210117398008Z-8b2de605/main/32c0a619bf0594c065d065d7e221ae2f11c85a62b9d2c5337b44f3930ba58400.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T210117398008Z-8b2de605/template_cache/seq-32c0a619bf0594c065d065d7e221ae2f11c85a62b9d2c5337b44f3930ba58400.aln-9d912adc22ac32ab823ea936aa51ccbf04336eb8f1d32d5718ea5856b341ed8b.npz",
+                    "template_entry_chain_ids": [
+                        "4lrh_D",
+                        "4kmz_A",
+                        "4kmx_A",
+                        "4km7_B",
+                        "5f4e_B",
+                        "5jkd_B",
+                        "5jkb_B",
+                        "5f4q_C",
+                        "5jyj_A",
+                        "5ejn_A",
+                        "5ejn_B",
+                        "6hce_A",
+                        "3hkl_A",
+                        "3hkl_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

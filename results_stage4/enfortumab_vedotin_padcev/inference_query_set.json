@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "enfortumab_vedotin_padcev": {
+            "query_name": "enfortumab_vedotin_padcev",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Enfortumab vedotin (Padcev) - heavy chain variable region (VH)",
+                    "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSSYNMNWVRQAPGKGLEWVSYISSSSSTIYYADSVKGRFTISRDNAKNSLSLQMNSLRDEDTAVYYCARAYYYGMDVWGQGTTVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKRVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T200710892830Z-fb970375/paired/c1b2fe4511f25cb6177593e9c67948e41e04e087595fd81b4a6df2cce8c8bdcd/b4b1342531853bdb6614c7dbb11a671bf48071d5536299dac1447693cfa60e84.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T200710892830Z-fb970375/main/b4b1342531853bdb6614c7dbb11a671bf48071d5536299dac1447693cfa60e84.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T200710892830Z-fb970375/template_cache/seq-b4b1342531853bdb6614c7dbb11a671bf48071d5536299dac1447693cfa60e84.aln-b40f33876b68477f6313e44610338291ddc81e284705b1b49b71acaf64b8cfc6.npz",
+                    "template_entry_chain_ids": [
+                        "1hzh_B",
+                        "6gfe_B",
+                        "6hyg_A",
+                        "4xh2_J",
+                        "8dxu_B",
+                        "6jjp_D",
+                        "6txz_E",
+                        "4k9e_B",
+                        "2r0l_B",
+                        "3hr5_D",
+                        "7mzk_D",
+                        "5vz1_B",
+                        "6ayz_A",
+                        "6wjl_B",
+                        "7kn3_C",
+                        "7uow_F",
+                        "5tlj_H",
+                        "8gpu_E",
+                        "6zer_E",
+                        "7k8r_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Enfortumab vedotin (Padcev) - light chain variable region (VL)",
+                    "sequence": "DIQMTQSPSSVSASVGDRVTITCRASQGISGWLAWYQQKPGKAPKFLIYAASTLQSGVPSRFSGSGSGTDFTLTISSLQPEDFATYYCQQANSFPPTFGGGTKVEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T200710892830Z-fb970375/paired/c1b2fe4511f25cb6177593e9c67948e41e04e087595fd81b4a6df2cce8c8bdcd/a67cb42832cc75b30c18ddb3569d13c96378e05c61ac3063e966fc38cad9dd82.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T200710892830Z-fb970375/main/a67cb42832cc75b30c18ddb3569d13c96378e05c61ac3063e966fc38cad9dd82.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T200710892830Z-fb970375/template_cache/seq-a67cb42832cc75b30c18ddb3569d13c96378e05c61ac3063e966fc38cad9dd82.aln-8d19d02eb6b5913f7e649a5a302f48465724918b7d7d5ce5aabb63777644ef71.npz",
+                    "template_entry_chain_ids": [
+                        "7kfy_C",
+                        "7kfx_C",
+                        "5d1q_A",
+                        "7kfv_G",
+                        "7xcz_C",
+                        "4kmt_A",
+                        "7czr_E",
+                        "7kxj_D",
+                        "7orb_E",
+                        "3n85_B",
+                        "7kqb_E",
+                        "4n9g_H",
+                        "2fgw_A",
+                        "1dee_E",
+                        "2r8s_B",
+                        "7zmk_N",
+                        "7klg_D",
+                        "1hez_C",
+                        "5e08_B",
+                        "2qqn_C"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "Nectin-4 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MPLSLGAEMWGPEAWLLLLLLLASFTGRCPAGELETSDVVTVVLGQDAKLPCFYRGDSGEQVGQVAWARVDAGEGAQELALLHSKYGLHVSPAYEGRVEQPPPPRNPLDGSVLLRNAVQADEGEYECRVSTFPAGSFQARLRLRVLVPPLPSLNPGPALEEGQGLTLAASCTAEGSPAPSVTWDTEVKGTTSSRSFKHSRSAAVTSEFHLVPSRSMNGQPLTCVVSHPGLLQDQRITHILHVSFLAEASVRGLEDQNLWHIGREGAMLKCLSEGQPPPSYNWTRLDGPLPSGVRVDGDTLGFPPLTTEHSGIYVCHVSNEFSSRDSQVTVDVLDPQEDSGKQVDLVSASVVVVGVIAALLFCLLVVVVVLMSRYHRRKAQQMTQKYEEELTLTRENSIRRLHSHHTDPRSQPEESVGLRAEGHPDSLKDNSSCSVMSEEPEGRSYSTLTTVREIETQTELLSPGSGRAEEEEDQDEGIKQAMNHFVQENGTLRAKPTGNGIYINGRGHLV",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T200710892830Z-fb970375/paired/c1b2fe4511f25cb6177593e9c67948e41e04e087595fd81b4a6df2cce8c8bdcd/47dae33285446c4aba143bab37177a3613fd5469c2e26c63c55b73512ce0b218.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T200710892830Z-fb970375/main/47dae33285446c4aba143bab37177a3613fd5469c2e26c63c55b73512ce0b218.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T200710892830Z-fb970375/template_cache/seq-47dae33285446c4aba143bab37177a3613fd5469c2e26c63c55b73512ce0b218.aln-f2498093fabb340a51fe79143706ce5d3e180566e675a8b9ad202dcfffc7b025.npz",
+                    "template_entry_chain_ids": [
+                        "4frw_C",
+                        "4fom_A",
+                        "5o5g_A",
+                        "5ope_A",
+                        "4u7m_A",
+                        "6iaa_C",
+                        "3b43_A",
+                        "3j8f_E",
+                        "3u82_B",
+                        "1nn8_A",
+                        "5z5k_A",
+                        "6arq_B",
+                        "7ok5_B",
+                        "7ok5_A",
+                        "7ol4_C",
+                        "7ol4_D",
+                        "2rjm_A",
+                        "2rik_A",
+                        "6o3o_D",
+                        "5uv6_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

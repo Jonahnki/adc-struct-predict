@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "sacituzumab_govitecan_trodelvy": {
+            "query_name": "sacituzumab_govitecan_trodelvy",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Sacituzumab govitecan (Trodelvy) - heavy chain variable region (VH)",
+                    "sequence": "QVQLQQSGSELKKPGASVKVSCKASGYTFTNYGMNWVKQAPGQGLKWMGWINTYTGEPTYTDDFKGRFAFSLDTSVSTAYLQISSLKADDTAVYFCARGGFGSSYWYFDVWGQGSLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKRVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T220630010741Z-d0e449de/paired/ce7320f4c1d074f0e0153dcce61632886908879f9e674d0dcd31469cb1807f4f/937bf7258283769564a7c619b4da01c21fac42874439c8e796141e50ef8884e8.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T220630010741Z-d0e449de/main/937bf7258283769564a7c619b4da01c21fac42874439c8e796141e50ef8884e8.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T220630010741Z-d0e449de/template_cache/seq-937bf7258283769564a7c619b4da01c21fac42874439c8e796141e50ef8884e8.aln-ec5c22eee96b371f22aca07ae3e9a1e874eff76092e1a5de2e30ed44c9c709b2.npz",
+                    "template_entry_chain_ids": [
+                        "6gfe_A",
+                        "6gfe_B",
+                        "3chn_E",
+                        "6hyg_A",
+                        "7s0e_B",
+                        "6att_B",
+                        "7s0d_D",
+                        "8hhx_D",
+                        "7xcz_B",
+                        "7kfx_B",
+                        "7kf1_J",
+                        "7kfv_H",
+                        "7rxl_B",
+                        "8ekf_A",
+                        "7kfy_B",
+                        "5aze_B",
+                        "6axk_A",
+                        "6u8k_H",
+                        "6bqb_B",
+                        "5occ_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Sacituzumab govitecan (Trodelvy) - light chain variable region (VL)",
+                    "sequence": "DIQLTQSPSSLSASVGDRVSITCKASQDVSIAVAWYQQKPGKAPKLLIYSASYRYTGVPDRFSGSGSGTDFTLTISSLQPEDFAVYYCQQHYITPLTFGAGTKVEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T220630010741Z-d0e449de/paired/ce7320f4c1d074f0e0153dcce61632886908879f9e674d0dcd31469cb1807f4f/d1afda0132ea1bf77a2097b8cc1e651505f651733ed966050c0abcff7d9c867a.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T220630010741Z-d0e449de/main/d1afda0132ea1bf77a2097b8cc1e651505f651733ed966050c0abcff7d9c867a.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T220630010741Z-d0e449de/template_cache/seq-d1afda0132ea1bf77a2097b8cc1e651505f651733ed966050c0abcff7d9c867a.aln-245d5c16cd992d655a32288637aea752cd53f0c09cc1c5a74c522a0eae1732ea.npz",
+                    "template_entry_chain_ids": [
+                        "1s78_C",
+                        "7kxj_D",
+                        "2r8s_B",
+                        "1tzi_A",
+                        "3n85_B",
+                        "5th9_D",
+                        "6oge_D",
+                        "7pkl_B",
+                        "7klg_D",
+                        "1fve_A",
+                        "5xhv_F",
+                        "6bi2_D",
+                        "6u8k_G",
+                        "5e08_B",
+                        "5bo1_F",
+                        "1t3f_A",
+                        "8dp3_B",
+                        "6u8d_C",
+                        "7kfw_D",
+                        "7keo_F"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "TROP2 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MARGPGLAPPPLRLPLLLLVLAAVTGHTAAQDNCTCPTNKMTVCSPDGPGGRCQCRALGSGMAVDCSTLTSKCLLLKARMSAPKNARTLVRPSEHALVDNDGLYDPDCDPEGRFKARQCNQTSVCWCVNSVGVRRTDKGDLSLRCDELVRTHHILIDLRHRPTAGAFNHSDLDAELRRLFRERYRLHPKFVAAVHYEQPTIQIELRQNTSQKAAGDVDIGDAAYYFERDIKGESLFQGRGGLDLRVRGEPLQVERTLIYYLDEIPPKFSMKRLTAGLIAVIVVVVVALVAGMAVLVITNRRKSGKYKKVEIKELGELRKEPSL",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T220630010741Z-d0e449de/paired/ce7320f4c1d074f0e0153dcce61632886908879f9e674d0dcd31469cb1807f4f/f337b2b4d3670cc9da5ce68671c1e4c1d5cbd6d6c9d04d0f76cffca42e43a1da.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T220630010741Z-d0e449de/main/f337b2b4d3670cc9da5ce68671c1e4c1d5cbd6d6c9d04d0f76cffca42e43a1da.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T220630010741Z-d0e449de/template_cache/seq-f337b2b4d3670cc9da5ce68671c1e4c1d5cbd6d6c9d04d0f76cffca42e43a1da.aln-2389fd365388d36845c253bd9ca9f54d13f58f931d95e10b05837b06194d76f0.npz",
+                    "template_entry_chain_ids": [
+                        "7e5n_A",
+                        "7pee_D",
+                        "7e5n_C",
+                        "4mzv_A",
+                        "6i07_D",
+                        "6i07_C",
+                        "8d6o_A",
+                        "8d6g_A",
+                        "8d6m_A",
+                        "6o0f_A",
+                        "7qtq_B",
+                        "7qtq_A",
+                        "6o0e_A",
+                        "6o0f_B",
+                        "6o0d_B",
+                        "8d6t_B",
+                        "8d6u_B",
+                        "8d6p_B",
+                        "7n4y_A",
+                        "7b75_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

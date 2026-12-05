@@ -1,0 +1,41 @@
+# ── Large / regenerable prediction artefacts ──
+# CIF model files under seed_42 dirs (large, regenerable with OpenFold3)
+results_stage4/*/*/seed_42/
+results_stage5/*/*/seed_42/
+
+# MSA alignments (large, regenerable)
+results_stage4/*/msas/
+results_stage5/*/msas/
+
+# OpenFold3 intermediate tensors (large, regenerable)
+results_stage4/*/openfold3_intermediates/
+results_stage5/*/openfold3_intermediates/
+
+# Raw HTML sequence scrapes
+stage4_sequence_raw/
+
+# ── Superseded / old versions ──
+*_old*.py
+*_old*.csv
+
+# ── Deposited PDB files (re-downloadable from RCSB) ──
+# Uncomment the next line to exclude them; they are small (~15 files)
+# stage3_structures/*.pdb
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.venv/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# ── IDE ──
+.vscode/
+.idea/

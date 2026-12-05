@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "mirzotamab_clezutoclax_abbv_155": {
+            "query_name": "mirzotamab_clezutoclax_abbv_155",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Mirzotamab clezutoclax (ABBV-155) - heavy chain variable region (VH)",
+                    "sequence": "EVQLQESGPGLVKPSETLSLTCAVTGYSITSGYSWHWIRQFPGNGLEWMGYIHSSGSTNYNPSLKSRISISRDTSKNQFFLKLSSVTAADTAVYYCAGYDDYFEYWGQGTTVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTHTCPPCPAPEAAGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210930289212Z-20d7193f/paired/412f88cde5a9e4c3f292e7dc618d20b3ca73e2895d2b0abf3ec6e1eb8f5f658c/ece3649eca81550cc656c594635b3260dd03b6bad3a6636691421c03cda2fe0e.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210930289212Z-20d7193f/main/ece3649eca81550cc656c594635b3260dd03b6bad3a6636691421c03cda2fe0e.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T210930289212Z-20d7193f/template_cache/seq-ece3649eca81550cc656c594635b3260dd03b6bad3a6636691421c03cda2fe0e.aln-823fdcb152adf9d80e703cad5c46032e268058a25767b9475f9f5c81a3fcaabf.npz",
+                    "template_entry_chain_ids": [
+                        "1hzh_A",
+                        "1hzh_B",
+                        "1mco_B",
+                        "6gfe_A",
+                        "6gfe_B",
+                        "1igt_B",
+                        "1igy_B",
+                        "6hyg_A",
+                        "5bmf_A",
+                        "5v4e_A",
+                        "7x13_D",
+                        "7czr_D",
+                        "6y1m_A",
+                        "5tjd_A",
+                        "8a47_B",
+                        "7bz5_B",
+                        "7zfe_C",
+                        "5v4e_H",
+                        "7n0a_C",
+                        "6m3c_L"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Mirzotamab clezutoclax (ABBV-155) - light chain variable region (VL)",
+                    "sequence": "DIQMTQSPSSLSASVGDRVTITCKASQNVGFNVAWYQQKPGKSPKALIYSASYRYSGVPSRFSGSGSGTDFTLTISSLQPEDFAEYFCQQYNWYPFTFGQGTKLEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210930289212Z-20d7193f/paired/412f88cde5a9e4c3f292e7dc618d20b3ca73e2895d2b0abf3ec6e1eb8f5f658c/210147251009bc4eab644e9c6ae141d1159ec7b7f6afddc596907bb8da76ff7f.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210930289212Z-20d7193f/main/210147251009bc4eab644e9c6ae141d1159ec7b7f6afddc596907bb8da76ff7f.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T210930289212Z-20d7193f/template_cache/seq-210147251009bc4eab644e9c6ae141d1159ec7b7f6afddc596907bb8da76ff7f.aln-fe7e87a447dbbea6b3bfd736cd3c3e280ed9c15d6c9fae1bcc7dbc90e2390a23.npz",
+                    "template_entry_chain_ids": [
+                        "3n85_B",
+                        "1s78_C",
+                        "7kxj_D",
+                        "6u8k_G",
+                        "5e08_B",
+                        "1t3f_A",
+                        "7kfw_D",
+                        "5xhv_F",
+                        "6u8d_C",
+                        "2r8s_B",
+                        "7klg_D",
+                        "1tzi_A",
+                        "7kfx_C",
+                        "7kfy_C",
+                        "8dp3_B",
+                        "3pgf_C",
+                        "2wub_G",
+                        "6oge_D",
+                        "7pkl_B",
+                        "1fve_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "B7H3_CD276 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MLRRRGSPGMGVHVGAALGALWFCLTGALEVQVPEDPVVALVGTDATLCCSFSPEPGFSLAQLNLIWQLTDTKQLVHSFAEGQDQGSAYANRTALFPDLLAQGNASLRLQRVRVADEGSFTCFVSIRDFGSAAVSLQVAAPYSKPSMTLEPNKDLRPGDTVTITCSSYQGYPEAEVFWQDGQGVPLTGNVTTSQMANEQGLFDVHSILRVVLGANGTYSCLVRNPVLQQDAHSSVTITPQRSPTGAVEVQVPEDPVVALVGTDATLRCSFSPEPGFSLAQLNLIWQLTDTKQLVHSFTEGRDQGSAYANRTALFPDLLAQGNASLRLQRVRVADEGSFTCFVSIRDFGSAAVSLQVAAPYSKPSMTLEPNKDLRPGDTVTITCSSYRGYPEAEVFWQDGQGVPLTGNVTTSQMANEQGLFDVHSVLRVVLGANGTYSCLVRNPVLQQDAHGSVTITGQPMTFPPEALWVTVGLSVCLIALLVALAFVCWRKIKQSCEEENAGAEDQDGEGEGSKTALQPLKHSDSKEDDGQEIA",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210930289212Z-20d7193f/paired/412f88cde5a9e4c3f292e7dc618d20b3ca73e2895d2b0abf3ec6e1eb8f5f658c/cfc4df123ba3da6e3b2e07252c3a396aa97265dcb448d12e36a85e241758eda5.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T210930289212Z-20d7193f/main/cfc4df123ba3da6e3b2e07252c3a396aa97265dcb448d12e36a85e241758eda5.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T210930289212Z-20d7193f/template_cache/seq-cfc4df123ba3da6e3b2e07252c3a396aa97265dcb448d12e36a85e241758eda5.aln-2c36d324b5b2a759823125ccfaf4881fe4d3e586207671105ff2c7e4e03588b1.npz",
+                    "template_entry_chain_ids": [
+                        "4i0k_A",
+                        "6iaa_C",
+                        "3b43_A",
+                        "5ope_A",
+                        "5o5g_A",
+                        "7ok5_A",
+                        "7ol4_C",
+                        "7ol4_D",
+                        "7ok5_B",
+                        "6efy_A",
+                        "6eg0_B",
+                        "4hh8_A",
+                        "5oj2_B",
+                        "5oj6_B",
+                        "5oj2_A",
+                        "7ol2_A",
+                        "6eg1_B",
+                        "4ofy_E",
+                        "4f8t_A",
+                        "1e07_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

@@ -1,0 +1,35 @@
+{
+  "queries": {
+    "db_1305": {
+      "chains": [
+        {
+          "molecule_type": "protein",
+          "chain_ids": "H",
+          "sequence": "QVQLVQSGAEVKKPGASVKVSCKASGYTFTTAGMQWVRQAPGQGLEWMGWINTHSGVPKYAEDFKGRVTISADTSTSTAYLQLSSLKSEDTAVYYCARSGFGSSYWYFDVWGQGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKRVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRYVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPGK",
+          "description": "DB-1305 - heavy chain variable region (VH)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": "L",
+          "sequence": "DIQMTQSPSSLSASVGDRVTITCKASQDVSTAVAWYQQKPGKAPKLLIYSASYRYTGVPSRFSGSGSGTDFTLTISSLQPEDFAVYYCQQHYITPLTFGQGTKLEIKRTVAAPSVFIFPPSDEQLKSGTASYVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHGGLSSPVTKSFNRGEC",
+          "description": "DB-1305 - light chain variable region (VL)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": "T",
+          "sequence": "MARGPGLAPPPLRLPLLLLVLAAVTGHTAAQDNCTCPTNKMTVCSPDGPGGRCQCRALGSGMAVDCSTLTSKCLLLKARMSAPKNARTLVRPSEHALVDNDGLYDPDCDPEGRFKARQCNQTSVCWCVNSVGVRRTDKGDLSLRCDELVRTHHILIDLRHRPTAGAFNHSDLDAELRRLFRERYRLHPKFVAAVHYEQPTIQIELRQNTSQKAAGDVDIGDAAYYFERDIKGESLFQGRGGLDLRVRGEPLQVERTLIYYLDEIPPKFSMKRLTAGLIAVIVVVVVALVAGMAVLVITNRRKSGKYKKVEIKELGELRKEPSL",
+          "description": "TROP2 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        }
+      ]
+    }
+  }
+}

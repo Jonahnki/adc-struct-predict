@@ -1,0 +1,40 @@
+{
+  "queries": {
+    "9vl2": {
+      "chains": [
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "H"
+          ],
+          "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTINNGWIHWVRQAPGKGLEWVAGIGPYGGSTFYADSVKGRFTISADTSKNTAYLQMNSLRAEDTAVYYCSRFIGSYSHMDYWGQGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKAEPK",
+          "description": "9VL2 - heavy chain (from deposited SEQRES)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "L"
+          ],
+          "sequence": "DIQMTQSPSSLSASVGDRVTITCRASQDVYYWVAWYQQKPGKAPKLLISSAGFLYSGVPSRFSGSGSGTDFTLTISSLQPEDFATYYCQQYFNFPLTFGQGTKVEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRG",
+          "description": "9VL2 - light chain (from deposited SEQRES)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "T"
+          ],
+          "sequence": "DPNFWLQVQESVTVQEGLCVLVPCTFFHPIPYYDKNSPVHGYWFREGAIISRDSPVATNKLDQEVQEETQGRFRLLGDLSRNNCSLSIVDARRRDNGSYFFRMERGSTKYSYKSPQLSVHVTDLTHRPKILIPGTLEPGHSKNLTCSVSWACEQGTPPIFSWLSAAPTSLGPRTTHSSVLIITPRPQDHGTNLTCQVKFAGAGVTTERTIQLNV",
+          "description": "9VL2 chain A - antigen/other (from deposited SEQRES): target for Gemtuzumab ozogamicin (Mylotarg)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "T2"
+          ],
+          "sequence": "DPNFWLQVQESVTVQEGLCVLVPCTFFHPIPYYDKNSPVHGYWFREGAIISRDSPVATNKLDQEVQEETQGRFRLLGDLSRNNCSLSIVDARRRDNGSYFFRMERGSTKYSYKSPQLSVHVTDLTHRPKILIPGTLEPGHSKNLTCSVSWACEQGTPPIFSWLSAAPTSLGPRTTHSSVLIITPRPQDHGTNLTCQVKFAGAGVTTERTIQLNV",
+          "description": "9VL2 chain D - antigen/other (from deposited SEQRES): target for Gemtuzumab ozogamicin (Mylotarg)"
+        }
+      ]
+    }
+  }
+}

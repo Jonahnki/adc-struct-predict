@@ -1,0 +1,40 @@
+{
+  "queries": {
+    "4zfo": {
+      "chains": [
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "H"
+          ],
+          "sequence": "QVQLQQSGGGLVQPGGSLKLSCAASGIDFSRYWMSWVRRAPGKGLEWIGEINPDSSTINYAPSLKDKFIISRDNAKNTLYLQMSKVRSEDTALYYCASLYYDYGDAMDYWGQGTSVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKRVEPA",
+          "description": "4ZFO - heavy chain (from deposited SEQRES)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "L"
+          ],
+          "sequence": "DIVMTQSQRFMTTSVGDRVSVTCKASQSVDSNVAWYQQKPRQSPKALIFSASLRFSGVPARFTGSGSGTDFTLTISNLQSEDLAEYFCQQYNNYPLTFGAGTKLELKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEA",
+          "description": "4ZFO - light chain (from deposited SEQRES)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "T"
+          ],
+          "sequence": "MLQMAGQCSQNEYFDSLLHACIPCQLRCSSNTPPLTCQRYCNASVTNSVKGTNA",
+          "description": "4ZFO chain F - antigen/other (from deposited SEQRES): target for Belantamab mafodotin (Blenrep)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "T2"
+          ],
+          "sequence": "MLQMAGQCSQNEYFDSLLHACIPCQLRCSSNTPPLTCQRYCNASVTNSVKGTNA",
+          "description": "4ZFO chain K - antigen/other (from deposited SEQRES): target for Belantamab mafodotin (Blenrep)"
+        }
+      ]
+    }
+  }
+}

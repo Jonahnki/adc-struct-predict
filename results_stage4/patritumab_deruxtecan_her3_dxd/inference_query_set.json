@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "patritumab_deruxtecan_her3_dxd": {
+            "query_name": "patritumab_deruxtecan_her3_dxd",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Patritumab deruxtecan (HER3-DXd) - heavy chain variable region (VH)",
+                    "sequence": "QVQLQQWGAGLLKPSETLSLTCAVYGGSFSGYYWSWIRQPPGKGLEWIGEINHSGSTNYNPSLKSRVTISVETSKNQFSLKLSSVTAADTAVYYCARDKWTWYFDLWGRGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKRVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T212253929787Z-50002a77/paired/1ccb7f5480c389bd422279ed60d6533d6615f2902c7caa016512150a07f36137/15a7b0c5a0906458c52b4291cda9a4822c5d0ebee36d33f3eda5ef0931ad9877.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T212253929787Z-50002a77/main/15a7b0c5a0906458c52b4291cda9a4822c5d0ebee36d33f3eda5ef0931ad9877.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T212253929787Z-50002a77/template_cache/seq-15a7b0c5a0906458c52b4291cda9a4822c5d0ebee36d33f3eda5ef0931ad9877.aln-d9e45654803accecb6816e30d4796b859d26cd8e8f1ce5b27a097c43da5fcd13.npz",
+                    "template_entry_chain_ids": [
+                        "1hzh_A",
+                        "1hzh_B",
+                        "6gfe_A",
+                        "6gfe_B",
+                        "1igt_B",
+                        "1igy_B",
+                        "6hyg_A",
+                        "7kkh_B",
+                        "7d0c_D",
+                        "6xc7_D",
+                        "7u0q_G",
+                        "7vsu_B",
+                        "7lka_C",
+                        "6foe_C",
+                        "4qhk_B",
+                        "7uow_F",
+                        "4xh2_J",
+                        "2gcy_B",
+                        "7swo_B",
+                        "7chp_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Patritumab deruxtecan (HER3-DXd) - light chain variable region (VL)",
+                    "sequence": "DIEMTQSPDSLAVSLGERATINCRSSQSVLYSSSNRNYLAWYQQNPGQPPKLLIYWASTRESGVPDRFSGSGSGTDFTLTISSLQAEDVAVYYCQQYYSTPRTFGQGTKVEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T212253929787Z-50002a77/paired/1ccb7f5480c389bd422279ed60d6533d6615f2902c7caa016512150a07f36137/693d75e6bc40b7f8ef0f678239378e08f2cf1405988d396a963e5cba093a3693.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T212253929787Z-50002a77/main/693d75e6bc40b7f8ef0f678239378e08f2cf1405988d396a963e5cba093a3693.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T212253929787Z-50002a77/template_cache/seq-693d75e6bc40b7f8ef0f678239378e08f2cf1405988d396a963e5cba093a3693.aln-5bf548f3d0bf1fd5c2a50579ee259184285d29f64e2d1267e8280007e78c4824.npz",
+                    "template_entry_chain_ids": [
+                        "7k9z_C",
+                        "5i1l_C",
+                        "7kn3_F",
+                        "7ld1_I",
+                        "7czx_E",
+                        "7sg4_E",
+                        "4nwu_B",
+                        "8d48_C",
+                        "1za6_G",
+                        "6azm_C",
+                        "7a5s_D",
+                        "7f9w_B",
+                        "6rlm_B",
+                        "6zec_A",
+                        "5ea0_B",
+                        "7ld1_E",
+                        "6w7y_D",
+                        "4k3j_D",
+                        "4x7t_D",
+                        "4m7l_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "HER3_ERBB3 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MRANDALQVLGLLFSLARGSEVGNSQAVCPGTLNGLSVTGDAENQYQTLYKLYERCEVVMGNLEIVLTGHNADLSFLQWIREVTGYVLVAMNEFSTLPLPNLRVVRGTQVYDGKFAIFVMLNYNTNSSHALRQLRLTQLTEILSGGVYIEKNDKLCHMDTIDWRDIVRDRDAEIVVKDNGRSCPPCHEVCKGRCWGPGSEDCQTLTKTICAPQCNGHCFGPNPNQCCHDECAGGCSGPQDTDCFACRHFNDSGACVPRCPQPLVYNKLTFQLEPNPHTKYQYGGVCVASCPHNFVVDQTSCVRACPPDKMEVDKNGLKMCEPCGGLCPKACEGTGSGSRFQTVDSSNIDGFVNCTKILGNLDFLITGLNGDPWHKIPALDPEKLNVFRTVREITGYLNIQSWPPHMHNFSVFSNLTTIGGRSLYNRGFSLLIMKNLNVTSLGFRSLKEISAGRIYISANRQLCYHHSLNWTKVLRGPTEERLDIKHNRPRRDCVAEGKVCDPLCSSGGCWGPGPGQCLSCRNYSRGGVCVTHCNFLNGEPREFAHEAECFSCHPECQPMEGTATCNGSGSDTCAQCAHFRDGPHCVSSCPHGVLGAKGPIYKYPDVQNECRPCHENCTQGCKGPELQDCLGQTLVLIGKTHLTMALTVIAGLVVIFMMLGGTFLYWRGRRIQNKRAMRRYLERGESIEPLDPSEKANKVLARIFKETELRKLKVLGSGVFGTVHKGVWIPEGESIKIPVCIKVIEDKSGRQSFQAVTDHMLAIGSLDHAHIVRLLGLCPGSSLQLVTQYLPLGSLLDHVRQHRGALGPQLLLNWGVQIAKGMYYLEEHGMVHRNLAARNVLLKSPSQVQVADFGVADLLPPDDKQLLYSEAKTPIKWMALESIHFGKYTHQSDVWSYGVTVWELMTFGAEPYAGLRLAEVPDLLEKGERLAQPQICTIDVYMVMVKCWMIDENIRPTFKELANEFTRMARDPPRYLVIKRESGPGIAPGPEPHGLTNKKLEEVELEPELDLDLDLEAEEDNLATTTLGSALSLPVGTLNRPRGSQSLLSPSSGYMPMNQGNLGESCQESAVSGSSERCPRPVSLHPMPRGCLASESSEGHVTGSEAELQEKVSMCRSRSRSRSPRPRGDSAYHSQRHSLLTPVTPLSPPGLEEEDVNGYVMPDTHLKGTPSSREGTLSSVGLSSVLGTEEEDEDEEYEYMNRRRRHSPPHPPRPSSLEELGYEYMDVGSDLSASLGSTQSCPLHPVPIMPTAGTTPDEDYEYMNRQRDGGGPGGDYAAMGACPASEQGYEEMRAFQGPGHQAPHVHYARLKTLRSLEATDSAFDNPDYWHSRLFPKANAQRT",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T212253929787Z-50002a77/paired/1ccb7f5480c389bd422279ed60d6533d6615f2902c7caa016512150a07f36137/17edac2fa022b912a92821032c8b6d4a300cd07a4c81906cb7faa2b94996f600.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T212253929787Z-50002a77/main/17edac2fa022b912a92821032c8b6d4a300cd07a4c81906cb7faa2b94996f600.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T212253929787Z-50002a77/template_cache/seq-17edac2fa022b912a92821032c8b6d4a300cd07a4c81906cb7faa2b94996f600.aln-b629b62a9cf74b4634c2f9ec9aff6734061540fa5d0cb2a178e644256fbc5c14.npz",
+                    "template_entry_chain_ids": [
+                        "4leo_C",
+                        "7mn8_A",
+                        "6kbi_B",
+                        "1m6b_B",
+                        "7mn5_A",
+                        "5cus_A",
+                        "1m6b_A",
+                        "6kbi_A",
+                        "2ahx_B",
+                        "2ahx_A",
+                        "3u7u_C",
+                        "3u7u_B",
+                        "3u7u_D",
+                        "3u7u_E",
+                        "3u7u_F",
+                        "3u9u_E",
+                        "3p11_C",
+                        "3u7u_A",
+                        "5cus_D",
+                        "1n8z_C"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

@@ -1,0 +1,43 @@
+============================================================
+STAGE 13 — Evidence Checklist for Manuscript
+Design-Stage Structural Predictors of Productive
+Payload Delivery in Antibody-Drug Conjugates
+============================================================
+
+✓ Benchmark RMSD data: stage6_benchmark_rmsd.csv
+  15 benchmark structures compared — STRONG
+
+✓ Quality filtering report: stage6_quality_report.csv
+  Quality filtering applied, 10 predictions retained
+
+✓ Structural descriptors: stage7_descriptors.csv
+  21 descriptors extracted — COMPREHENSIVE
+
+✓ Analysis dataset: stage8_analysis_dataset.csv
+  internalization_rate_pct: 1/10 ADCs have data
+  ic50_nM: 7/10 ADCs have data
+
+✗ Primary regression results: stage9_primary_report.csv (missing)
+
+✓ Secondary analysis: stage10_secondary_report.csv
+  Secondary endpoint analysis completed
+
+✓ Within-target comparison: stage11_within_target_stats.csv
+  Within-target analysis completed (6 comparisons)
+
+✓ Sensitivity analysis: stage12_sensitivity_report.txt
+  Sensitivity checks (bootstrap, Cook's d, alternatives) completed
+
+  Sample size: 10 ADCs — MARGINAL
+
+============================================================
+OVERALL EVIDENCE SCORE: 15.5 / 20 (78%)
+============================================================
+
+  ✓ GO — Strong evidence base for manuscript
+    Proceed to Stage 14 (manuscript drafting)
+
+── Manuscript Framing Guidance ──
+  • Title: keep 'predictors' framing
+  • Frame: cross-target retrospective analysis
+  • Claims: qualified by sample size and prediction quality

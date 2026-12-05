@@ -1,0 +1,231 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "4zfo": {
+            "query_name": "4zfo",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "4ZFO - heavy chain (from deposited SEQRES)",
+                    "sequence": "QVQLQQSGGGLVQPGGSLKLSCAASGIDFSRYWMSWVRRAPGKGLEWIGEINPDSSTINYAPSLKDKFIISRDNAKNTLYLQMSKVRSEDTALYYCASLYYDYGDAMDYWGQGTSVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKRVEPA",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T171342670377Z-aaef742f/paired/ed85ed247829a6ba20bc4d63c18d994ba01bea006f6c97c8d5b16c6a193826ca/e4d4fd4a7181f690e81f4c3163a9168394d89582b3ea80ed4d344beee8bb629e.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T171342670377Z-aaef742f/main/e4d4fd4a7181f690e81f4c3163a9168394d89582b3ea80ed4d344beee8bb629e.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T171342670377Z-aaef742f/template_cache/seq-e4d4fd4a7181f690e81f4c3163a9168394d89582b3ea80ed4d344beee8bb629e.aln-1564de4a609ce3b63a22acb07fb7d458850e8dc37a89d0abc3f95b29bc79a170.npz",
+                    "template_entry_chain_ids": [
+                        "6o25_A",
+                        "6dkj_A",
+                        "3nh7_G",
+                        "7kmk_G",
+                        "8dn6_E",
+                        "3pgf_B",
+                        "7pkl_A",
+                        "7zjl_I",
+                        "7n4l_B",
+                        "5xhf_D",
+                        "4nki_A",
+                        "4zfo_E",
+                        "3hi5_A",
+                        "6ss6_D",
+                        "4zfo_C",
+                        "7rqq_A",
+                        "6d01_A",
+                        "4hjg_B",
+                        "4jfz_B",
+                        "6my4_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "4ZFO - light chain (from deposited SEQRES)",
+                    "sequence": "DIVMTQSQRFMTTSVGDRVSVTCKASQSVDSNVAWYQQKPRQSPKALIFSASLRFSGVPARFTGSGSGTDFTLTISNLQSEDLAEYFCQQYNNYPLTFGAGTKLELKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEA",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T171342670377Z-aaef742f/paired/ed85ed247829a6ba20bc4d63c18d994ba01bea006f6c97c8d5b16c6a193826ca/b042e0345edb383499dee948a97d9aa27d3a2d5d35288e5ee47009e5c097b2c8.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T171342670377Z-aaef742f/main/b042e0345edb383499dee948a97d9aa27d3a2d5d35288e5ee47009e5c097b2c8.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T171342670377Z-aaef742f/template_cache/seq-b042e0345edb383499dee948a97d9aa27d3a2d5d35288e5ee47009e5c097b2c8.aln-bd7a29ee4249a2148ee2f5b19f713e2e0bff7ce3a0b9498b7abadf22124adefe.npz",
+                    "template_entry_chain_ids": [
+                        "6x9x_B",
+                        "7st5_E",
+                        "7vmz_A",
+                        "6y92_E",
+                        "3giz_A",
+                        "2qqk_C",
+                        "1b6d_B",
+                        "5ggr_D",
+                        "6i04_C",
+                        "7t99_H",
+                        "5u4r_B",
+                        "7dun_B",
+                        "5sx5_C",
+                        "6hhc_A",
+                        "6wvz_B",
+                        "1ngw_A",
+                        "1ngx_C",
+                        "7kqg_C",
+                        "7kba_D",
+                        "7ntc_E"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "4ZFO chain F - antigen/other (from deposited SEQRES): target for Belantamab mafodotin (Blenrep)",
+                    "sequence": "MLQMAGQCSQNEYFDSLLHACIPCQLRCSSNTPPLTCQRYCNASVTNSVKGTNA",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T171342670377Z-aaef742f/paired/ed85ed247829a6ba20bc4d63c18d994ba01bea006f6c97c8d5b16c6a193826ca/b1e8403a0ebe8969923e94ca6d6e3c824919a6dc2f4e332aeea3b73023f4992d.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T171342670377Z-aaef742f/main/b1e8403a0ebe8969923e94ca6d6e3c824919a6dc2f4e332aeea3b73023f4992d.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T171342670377Z-aaef742f/template_cache/seq-b1e8403a0ebe8969923e94ca6d6e3c824919a6dc2f4e332aeea3b73023f4992d.aln-9559cee2884ec8bf9db48cd19677cf1553dfaadedb7b4b1f7433cbe93fc729eb.npz",
+                    "template_entry_chain_ids": [
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "6j7w_B",
+                        "1xu2_E",
+                        "1oqd_K",
+                        "1oqd_M",
+                        "1oqd_R",
+                        "6j7w_D",
+                        "1xu2_D",
+                        "4zfo_F",
+                        "1xu2_F",
+                        "1oqd_N",
+                        "1xu1_D",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xu1_E",
+                        "1xu1_F"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T2"
+                    ],
+                    "description": "4ZFO chain K - antigen/other (from deposited SEQRES): target for Belantamab mafodotin (Blenrep)",
+                    "sequence": "MLQMAGQCSQNEYFDSLLHACIPCQLRCSSNTPPLTCQRYCNASVTNSVKGTNA",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T171342670377Z-aaef742f/paired/ed85ed247829a6ba20bc4d63c18d994ba01bea006f6c97c8d5b16c6a193826ca/b1e8403a0ebe8969923e94ca6d6e3c824919a6dc2f4e332aeea3b73023f4992d.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T171342670377Z-aaef742f/main/b1e8403a0ebe8969923e94ca6d6e3c824919a6dc2f4e332aeea3b73023f4992d.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T171342670377Z-aaef742f/template_cache/seq-b1e8403a0ebe8969923e94ca6d6e3c824919a6dc2f4e332aeea3b73023f4992d.aln-9559cee2884ec8bf9db48cd19677cf1553dfaadedb7b4b1f7433cbe93fc729eb.npz",
+                    "template_entry_chain_ids": [
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "6j7w_B",
+                        "1xu2_E",
+                        "1oqd_K",
+                        "1oqd_M",
+                        "1oqd_R",
+                        "6j7w_D",
+                        "1xu2_D",
+                        "4zfo_F",
+                        "1xu2_F",
+                        "1oqd_N",
+                        "1xu1_D",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xut_A",
+                        "1xu1_E",
+                        "1xu1_F"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

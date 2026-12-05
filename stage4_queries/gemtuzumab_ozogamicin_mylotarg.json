@@ -1,0 +1,35 @@
+{
+  "queries": {
+    "gemtuzumab_ozogamicin_mylotarg": {
+      "chains": [
+        {
+          "molecule_type": "protein",
+          "chain_ids": "H",
+          "sequence": "EVQLVQSGAEVKKPGSSVKVSCKASGYTITDSNIHWVRQAPGQSLEWIGYIYPYNGGTDYNQKFKNRATLTVDNPTNTAYMELSSLRSEDTAFYYCVNGNPWLAYWGQGTLVTVSSASTKGPSVFPLAPCSRSTSESTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTKTYTCNVDHKPSNTKVDKRVESKYGPPCPPCPAPEFLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSQEDPEVQFNWYVDGVEVHNAKTKPREEQFNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKGLPSSIEKTISKAKGQPREPQVYTLPPSQEEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSRLTVDKSRWQEGNVFSCSVMHEALHNHYTQKSLSLSLGK",
+          "description": "Gemtuzumab ozogamicin (Mylotarg) - heavy chain variable region (VH)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": "L",
+          "sequence": "DIQLTQSPSTLSASVGDRVTITCRASESLDNYGIRFLTWFQQKPGKAPKLLMYAASNQGSGVPSRFSGSGSGTEFTLTISSLQPDDFATYYCQQTKEVPWSFGQGTKVEVKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+          "description": "Gemtuzumab ozogamicin (Mylotarg) - light chain variable region (VL)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": "T",
+          "sequence": "MPLLLLLPLLWAGALAMDPNFWLQVQESVTVQEGLCVLVPCTFFHPIPYYDKNSPVHGYWFREGAIISRDSPVATNKLDQEVQEETQGRFRLLGDPSRNNCSLSIVDARRRDNGSYFFRMERGSTKYSYKSPQLSVHVTDLTHRPKILIPGTLEPGHSKNLTCSVSWACEQGTPPIFSWLSAAPTSLGPRTTHSSVLIITPRPQDHGTNLTCQVKFAGAGVTTERTIQLNVTYVPQNPTTGIFPGDGSGKQETRAGVVHGAIGGAGVTALLALCLCLIFFIVKTHRRKAARTAVGRNDTHPTTGSASPKHQKKSKLHGPTETSSCSGAAPTVEMDEELHYASLNFHGMNPSKDTSTEYSEVRTQ",
+          "description": "CD33 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+          "use_msas": true,
+          "use_main_msas": true,
+          "use_paired_msas": true
+        }
+      ]
+    }
+  }
+}

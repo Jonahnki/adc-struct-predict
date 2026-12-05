@@ -1,0 +1,11 @@
+adc_name,sample_ranking_score,iptm,ptm,avg_plddt,has_clash,iptm_h_t,iptm_h_l,iptm_l_t,best_cif_path
+belantamab_mafodotin_blenrep,0.6886,0.6097,0.5536,79.31,0.0,0.3422,0.8538,0.5312,results_stage4/belantamab_mafodotin_blenrep/belantamab_mafodotin_blenrep/seed_42/belantamab_mafodotin_blenrep_seed_42_sample_3_model.cif
+cmg901,0.516,0.4298,0.556,76.8,0.0,0.175,0.9063,0.1871,results_stage4/cmg901/cmg901/seed_42/cmg901_seed_42_sample_1_model.cif
+datopotamab_deruxtecan_datroway,0.5137,0.4544,0.4774,80.87,0.0,0.1735,0.8285,0.1403,results_stage4/datopotamab_deruxtecan_datroway/datopotamab_deruxtecan_datroway/seed_42/datopotamab_deruxtecan_datroway_seed_42_sample_2_model.cif
+db_1305,0.5193,0.4584,0.4819,80.96,0.0,0.1761,0.8401,0.1451,results_stage4/db_1305/db_1305/seed_42/db_1305_seed_42_sample_3_model.cif
+gemtuzumab_ozogamicin_mylotarg,0.5245,0.4396,0.4692,80.02,0.0,0.1627,0.852,0.1385,results_stage4/gemtuzumab_ozogamicin_mylotarg/gemtuzumab_ozogamicin_mylotarg/seed_42/gemtuzumab_ozogamicin_mylotarg_seed_42_sample_2_model.cif
+loncastuximab_tesirine_zynlonta,0.6619,0.5336,0.5355,76.25,0.0,0.3785,0.8875,0.507,results_stage4/loncastuximab_tesirine_zynlonta/loncastuximab_tesirine_zynlonta/seed_42/loncastuximab_tesirine_zynlonta_seed_42_sample_3_model.cif
+mirvetuximab_soravtansine_elahere,0.5563,0.5252,0.5208,83.0,0.0,0.2086,0.8724,0.1691,results_stage4/mirvetuximab_soravtansine_elahere/mirvetuximab_soravtansine_elahere/seed_42/mirvetuximab_soravtansine_elahere_seed_42_sample_1_model.cif
+pivekimab_sunirine_pvzy_decnupaz,0.7305,0.6907,0.6161,83.37,0.0,0.557,0.8643,0.546,results_stage4/pivekimab_sunirine_pvzy_decnupaz/pivekimab_sunirine_pvzy_decnupaz/seed_42/pivekimab_sunirine_pvzy_decnupaz_seed_42_sample_2_model.cif
+sacituzumab_govitecan_trodelvy,0.5119,0.4523,0.4691,81.17,0.0,0.1807,0.824,0.147,results_stage4/sacituzumab_govitecan_trodelvy/sacituzumab_govitecan_trodelvy/seed_42/sacituzumab_govitecan_trodelvy_seed_42_sample_2_model.cif
+tisotumab_vedotin_tivdak,0.7105,0.6745,0.5983,83.74,0.0,0.5038,0.8548,0.5528,results_stage4/tisotumab_vedotin_tivdak/tisotumab_vedotin_tivdak/seed_42/tisotumab_vedotin_tivdak_seed_42_sample_1_model.cif

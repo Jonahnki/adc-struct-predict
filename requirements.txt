@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.14
+statsmodels>=0.14
+scikit-learn>=1.5
+biopython>=1.83
+freesasa>=2.2
+python-docx>=1.1
+requests>=2.31

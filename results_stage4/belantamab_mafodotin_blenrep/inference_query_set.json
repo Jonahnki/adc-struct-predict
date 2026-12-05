@@ -1,0 +1,156 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "belantamab_mafodotin_blenrep": {
+            "query_name": "belantamab_mafodotin_blenrep",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Belantamab mafodotin (Blenrep) - heavy chain variable region (VH)",
+                    "sequence": "QVQLVQSGAEVKKPGSSVKVSCKASGGTFSNYWMHWVRQAPGQGLEWMGATYRGHSDTYYNQKFKGRVTITADKSTSTAYMELSSLRSEDTAVYYCARGAIYDGYDVLDNWGQGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSRDELTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T192229063956Z-bd8140e7/paired/84135edef4e9cad3dbb7030401e179f9fd69f3870b1540723513bf0195899396/c014c0fdaf77baea4e2d2843ee82f8c2045f94d80d295c4a005a23a19bde8271.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T192229063956Z-bd8140e7/main/c014c0fdaf77baea4e2d2843ee82f8c2045f94d80d295c4a005a23a19bde8271.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T192229063956Z-bd8140e7/template_cache/seq-c014c0fdaf77baea4e2d2843ee82f8c2045f94d80d295c4a005a23a19bde8271.aln-12afb692020c6d4a86964f0a7596eff4445ae8798f462ab6da0d1f9c902939a7.npz",
+                    "template_entry_chain_ids": [
+                        "6gfe_A",
+                        "6gfe_B",
+                        "3chn_E",
+                        "6hyg_A",
+                        "7s0e_B",
+                        "8ekf_A",
+                        "6att_B",
+                        "7xcz_B",
+                        "7s0d_D",
+                        "7kfx_B",
+                        "8hhx_D",
+                        "5aze_B",
+                        "6axk_A",
+                        "7kfv_H",
+                        "7kfy_B",
+                        "7kf1_J",
+                        "6bqb_B",
+                        "5occ_B",
+                        "7kfw_H",
+                        "6u8k_H"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Belantamab mafodotin (Blenrep) - light chain variable region (VL)",
+                    "sequence": "DIQMTQSPSSLSASVGDRVTITCSASQDISNYLNWYQQKPGKAPKLLIYYTSNLHSGVPSRFSGSGSGTDFTLTISSLQPEDFATYYCQQYRKLPWTFGQGTKLEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T192229063956Z-bd8140e7/paired/84135edef4e9cad3dbb7030401e179f9fd69f3870b1540723513bf0195899396/cf8a6a6e9ee5ac629c48a9f24818b5b5dde777e17112a5626826a83f4135b81e.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T192229063956Z-bd8140e7/main/cf8a6a6e9ee5ac629c48a9f24818b5b5dde777e17112a5626826a83f4135b81e.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T192229063956Z-bd8140e7/template_cache/seq-cf8a6a6e9ee5ac629c48a9f24818b5b5dde777e17112a5626826a83f4135b81e.aln-6363c950b6c61d2d58b593169306b5389df446918c177b28db1eb56e19abf048.npz",
+                    "template_entry_chain_ids": [
+                        "2fgw_A",
+                        "7kxj_D",
+                        "7kfw_D",
+                        "3n85_B",
+                        "4n9g_H",
+                        "7kfx_C",
+                        "7kfy_C",
+                        "5xhv_F",
+                        "6u8k_G",
+                        "5d1q_A",
+                        "7zmk_N",
+                        "7klg_D",
+                        "7czu_G",
+                        "7kfv_G",
+                        "5e08_B",
+                        "2r8s_B",
+                        "2qqn_C",
+                        "1s78_C",
+                        "1fve_A",
+                        "4kmt_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "BCMA - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MLQMAGQCSQNEYFDSLLHACIPCQLRCSSNTPPLTCQRYCNASVTNSVKGTNAILWTCLGLSLIISLAVFVLMFLLRKINSEPLKDEFKNTGSGLLGMANIDLEKSRTGDEIILPRGLEYTVEECTCEDCIKSKPKVDSDHCFPLPAMEEGATILVTTKTNDYCKSLPAALSATEIEKSISAR",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T192229063956Z-bd8140e7/paired/84135edef4e9cad3dbb7030401e179f9fd69f3870b1540723513bf0195899396/4b524cded1d0dcca58eed976f96f88678f4c739ef87aefccfd2f2ffc05de1410.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T192229063956Z-bd8140e7/main/4b524cded1d0dcca58eed976f96f88678f4c739ef87aefccfd2f2ffc05de1410.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T192229063956Z-bd8140e7/template_cache/seq-4b524cded1d0dcca58eed976f96f88678f4c739ef87aefccfd2f2ffc05de1410.aln-dff5533ecbf67d4ecfe99ec928f1e2b4995fdfcdd52516e477eac016302df02b.npz",
+                    "template_entry_chain_ids": [
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "2kn1_A",
+                        "6j7w_B",
+                        "1xu2_E",
+                        "1oqd_K",
+                        "1oqd_M",
+                        "1oqd_R",
+                        "6j7w_D",
+                        "4zfo_F",
+                        "1xu2_D",
+                        "1xu2_F",
+                        "1oqd_N"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

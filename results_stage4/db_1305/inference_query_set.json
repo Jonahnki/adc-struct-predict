@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "db_1305": {
+            "query_name": "db_1305",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "DB-1305 - heavy chain variable region (VH)",
+                    "sequence": "QVQLVQSGAEVKKPGASVKVSCKASGYTFTTAGMQWVRQAPGQGLEWMGWINTHSGVPKYAEDFKGRVTISADTSTSTAYLQLSSLKSEDTAVYYCARSGFGSSYWYFDVWGQGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKRVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRYVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T195252058493Z-02ea204f/paired/87483b068f5aebd1addc091512864de349b9453d1ae531796b095ecb04a66acb/4aae9fadcb1edd50da981d404c169690ab073b3ceb9518cac07b165e129294c0.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T195252058493Z-02ea204f/main/4aae9fadcb1edd50da981d404c169690ab073b3ceb9518cac07b165e129294c0.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T195252058493Z-02ea204f/template_cache/seq-4aae9fadcb1edd50da981d404c169690ab073b3ceb9518cac07b165e129294c0.aln-fe0d18be7d049315a0736b422f12d1c120f13c24735fec0b23796e38164634a2.npz",
+                    "template_entry_chain_ids": [
+                        "6gfe_A",
+                        "6gfe_B",
+                        "3chn_E",
+                        "6hyg_A",
+                        "7s0e_B",
+                        "6att_B",
+                        "7s0d_D",
+                        "5aze_B",
+                        "7kfx_B",
+                        "7xcz_B",
+                        "8ekf_A",
+                        "8hhx_D",
+                        "7kfv_H",
+                        "7rxl_B",
+                        "7kf1_J",
+                        "7kfy_B",
+                        "6axk_A",
+                        "6u8k_H",
+                        "5occ_B",
+                        "7kfw_H"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "DB-1305 - light chain variable region (VL)",
+                    "sequence": "DIQMTQSPSSLSASVGDRVTITCKASQDVSTAVAWYQQKPGKAPKLLIYSASYRYTGVPSRFSGSGSGTDFTLTISSLQPEDFAVYYCQQHYITPLTFGQGTKLEIKRTVAAPSVFIFPPSDEQLKSGTASYVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHGGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T195252058493Z-02ea204f/paired/87483b068f5aebd1addc091512864de349b9453d1ae531796b095ecb04a66acb/f36f24a8fc993266de226acef89935cb3d3a68470ec4d1fd5ea4c7ac4bab893c.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T195252058493Z-02ea204f/main/f36f24a8fc993266de226acef89935cb3d3a68470ec4d1fd5ea4c7ac4bab893c.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T195252058493Z-02ea204f/template_cache/seq-f36f24a8fc993266de226acef89935cb3d3a68470ec4d1fd5ea4c7ac4bab893c.aln-401278f872644f04eaa1da478ed30166ff5e262d6c4c76970cc67f1a80c0ad33.npz",
+                    "template_entry_chain_ids": [
+                        "1s78_C",
+                        "6oge_D",
+                        "7pkl_B",
+                        "1fve_A",
+                        "1tzi_A",
+                        "3n85_B",
+                        "5th9_D",
+                        "2r8s_B",
+                        "5xhv_F",
+                        "7kxj_D",
+                        "6bi2_D",
+                        "1t3f_A",
+                        "7klg_D",
+                        "6u8k_G",
+                        "4kmt_A",
+                        "5bo1_F",
+                        "5d1q_A",
+                        "2qqn_C",
+                        "7kfw_D",
+                        "5e08_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "TROP2 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MARGPGLAPPPLRLPLLLLVLAAVTGHTAAQDNCTCPTNKMTVCSPDGPGGRCQCRALGSGMAVDCSTLTSKCLLLKARMSAPKNARTLVRPSEHALVDNDGLYDPDCDPEGRFKARQCNQTSVCWCVNSVGVRRTDKGDLSLRCDELVRTHHILIDLRHRPTAGAFNHSDLDAELRRLFRERYRLHPKFVAAVHYEQPTIQIELRQNTSQKAAGDVDIGDAAYYFERDIKGESLFQGRGGLDLRVRGEPLQVERTLIYYLDEIPPKFSMKRLTAGLIAVIVVVVVALVAGMAVLVITNRRKSGKYKKVEIKELGELRKEPSL",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T195252058493Z-02ea204f/paired/87483b068f5aebd1addc091512864de349b9453d1ae531796b095ecb04a66acb/f337b2b4d3670cc9da5ce68671c1e4c1d5cbd6d6c9d04d0f76cffca42e43a1da.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T195252058493Z-02ea204f/main/f337b2b4d3670cc9da5ce68671c1e4c1d5cbd6d6c9d04d0f76cffca42e43a1da.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T195252058493Z-02ea204f/template_cache/seq-f337b2b4d3670cc9da5ce68671c1e4c1d5cbd6d6c9d04d0f76cffca42e43a1da.aln-2389fd365388d36845c253bd9ca9f54d13f58f931d95e10b05837b06194d76f0.npz",
+                    "template_entry_chain_ids": [
+                        "7e5n_A",
+                        "7pee_D",
+                        "7e5n_C",
+                        "4mzv_A",
+                        "6i07_D",
+                        "6i07_C",
+                        "8d6o_A",
+                        "8d6g_A",
+                        "8d6m_A",
+                        "6o0f_A",
+                        "7qtq_B",
+                        "7qtq_A",
+                        "6o0e_A",
+                        "6o0f_B",
+                        "6o0d_B",
+                        "8d6t_B",
+                        "8d6u_B",
+                        "8d6p_B",
+                        "7n4y_A",
+                        "7b75_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

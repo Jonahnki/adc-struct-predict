@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "gemtuzumab_ozogamicin_mylotarg": {
+            "query_name": "gemtuzumab_ozogamicin_mylotarg",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Gemtuzumab ozogamicin (Mylotarg) - heavy chain variable region (VH)",
+                    "sequence": "EVQLVQSGAEVKKPGSSVKVSCKASGYTITDSNIHWVRQAPGQSLEWIGYIYPYNGGTDYNQKFKNRATLTVDNPTNTAYMELSSLRSEDTAFYYCVNGNPWLAYWGQGTLVTVSSASTKGPSVFPLAPCSRSTSESTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTKTYTCNVDHKPSNTKVDKRVESKYGPPCPPCPAPEFLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSQEDPEVQFNWYVDGVEVHNAKTKPREEQFNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKGLPSSIEKTISKAKGQPREPQVYTLPPSQEEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSRLTVDKSRWQEGNVFSCSVMHEALHNHYTQKSLSLSLGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T202210429317Z-bc7b65fe/paired/f43cbc9714ae0bcf9021b19d4d4447d88778b87cc70652df06963871d7c5b714/03e99df516adc35953759ff4d8eb26173fe33ae6ab3dec0230d2762d0bd92514.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T202210429317Z-bc7b65fe/main/03e99df516adc35953759ff4d8eb26173fe33ae6ab3dec0230d2762d0bd92514.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T202210429317Z-bc7b65fe/template_cache/seq-03e99df516adc35953759ff4d8eb26173fe33ae6ab3dec0230d2762d0bd92514.aln-77dc3ffb401d2bca48b4e02479aa9f2a291613bce0d68c863ad923252729ba28.npz",
+                    "template_entry_chain_ids": [
+                        "6gfe_A",
+                        "6gfe_B",
+                        "2rcj_C",
+                        "6hyg_A",
+                        "7zfe_C",
+                        "5v4e_A",
+                        "7x13_D",
+                        "7n0a_C",
+                        "8a47_B",
+                        "7czr_D",
+                        "7bz5_B",
+                        "5whj_A",
+                        "5v4e_H",
+                        "2fgw_B",
+                        "6d4m_A",
+                        "5f3b_C",
+                        "6m3c_L",
+                        "6d4n_B",
+                        "6otc_B",
+                        "7xik_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Gemtuzumab ozogamicin (Mylotarg) - light chain variable region (VL)",
+                    "sequence": "DIQLTQSPSTLSASVGDRVTITCRASESLDNYGIRFLTWFQQKPGKAPKLLMYAASNQGSGVPSRFSGSGSGTEFTLTISSLQPDDFATYYCQQTKEVPWSFGQGTKVEVKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T202210429317Z-bc7b65fe/paired/f43cbc9714ae0bcf9021b19d4d4447d88778b87cc70652df06963871d7c5b714/d19440c1428fedf752e76c4c6de46fc056e0b79b027227c1cd6dc3e680cb22ca.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T202210429317Z-bc7b65fe/main/d19440c1428fedf752e76c4c6de46fc056e0b79b027227c1cd6dc3e680cb22ca.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T202210429317Z-bc7b65fe/template_cache/seq-d19440c1428fedf752e76c4c6de46fc056e0b79b027227c1cd6dc3e680cb22ca.aln-cf225f77fba50b64cf2a24725015255a82ce4299c6977348ca26409989f79e5e.npz",
+                    "template_entry_chain_ids": [
+                        "4hs8_C",
+                        "4i77_B",
+                        "6m3c_K",
+                        "6tco_A",
+                        "6tcq_B",
+                        "3qrg_A",
+                        "7q4q_C",
+                        "8il3_A",
+                        "3hr5_E",
+                        "5d1q_A",
+                        "5fb8_A",
+                        "8d54_B",
+                        "5g64_E",
+                        "4z5r_H",
+                        "7kxj_D",
+                        "5nb5_C",
+                        "4kmt_A",
+                        "1t3f_A",
+                        "3n85_B",
+                        "7kfw_D"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "CD33 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MPLLLLLPLLWAGALAMDPNFWLQVQESVTVQEGLCVLVPCTFFHPIPYYDKNSPVHGYWFREGAIISRDSPVATNKLDQEVQEETQGRFRLLGDPSRNNCSLSIVDARRRDNGSYFFRMERGSTKYSYKSPQLSVHVTDLTHRPKILIPGTLEPGHSKNLTCSVSWACEQGTPPIFSWLSAAPTSLGPRTTHSSVLIITPRPQDHGTNLTCQVKFAGAGVTTERTIQLNVTYVPQNPTTGIFPGDGSGKQETRAGVVHGAIGGAGVTALLALCLCLIFFIVKTHRRKAARTAVGRNDTHPTTGSASPKHQKKSKLHGPTETSSCSGAAPTVEMDEELHYASLNFHGMNPSKDTSTEYSEVRTQ",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T202210429317Z-bc7b65fe/paired/f43cbc9714ae0bcf9021b19d4d4447d88778b87cc70652df06963871d7c5b714/8fb99dae835bde979e1d51a7f507aaab6d497877d6889da514fcbbe87f15f14d.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T202210429317Z-bc7b65fe/main/8fb99dae835bde979e1d51a7f507aaab6d497877d6889da514fcbbe87f15f14d.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T202210429317Z-bc7b65fe/template_cache/seq-8fb99dae835bde979e1d51a7f507aaab6d497877d6889da514fcbbe87f15f14d.aln-3d44e7cba57ef39760046a6107b87f84c3fb1da95a60473a44a5c3d600fb66bb.npz",
+                    "template_entry_chain_ids": [
+                        "7aw6_A",
+                        "5ihb_C",
+                        "2zg2_A",
+                        "2zg3_A",
+                        "2zg1_A",
+                        "5lfv_B",
+                        "5lf5_A",
+                        "5lfu_A",
+                        "6d4a_B",
+                        "5lfr_A",
+                        "5lfv_A",
+                        "1o7v_A",
+                        "2n7b_A",
+                        "7qu6_B",
+                        "5vkj_A",
+                        "1nko_A",
+                        "5vl3_A",
+                        "2hrl_A",
+                        "5vl3_C",
+                        "5vkm_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

@@ -1,0 +1,11 @@
+adc_name,target,clinical_status,internalization_rate_pct,internalization_assay,internalization_cell_line,internalization_reference,dar_retention_pct,dar_retention_timepoint_h,dar_retention_reference,ic50_nM,ic50_cell_line,ic50_reference
+belantamab_mafodotin_blenrep,BCMA,approved,,,,,,,,0.12,BCMA+++ cells,"adcdb DRG0VRGXY; Tai et al. Blood 2014"
+cmg901,Claudin 18.2,phase_3,,,,,,,,,,
+datopotamab_deruxtecan_datroway,Trop-2,approved,68.5,flow cytometry internalization,NCI-N87,MedChemExpress product data,,,,2.0,"TROP2-high cell lines (median of 0.48-7.8 nM range)",Okajima et al. Mol Cancer Ther 2021
+db_1305,Trop-2,phase_1,,,,,,,,,,
+gemtuzumab_ozogamicin_mylotarg,CD33,approved,,,,,,,,0.16,HL-60,"Hamann et al. Bioconjug Chem 2002 (24 ng/mL converted at 150 kDa)"
+loncastuximab_tesirine_zynlonta,CD19,approved,,,,,,,,0.0041,"60 lymphoma cell lines (median)","Kahl et al. Haematologica 2022"
+mirvetuximab_soravtansine_elahere,FRa,approved,,,,,,,,0.5,"FRa-expressing tumor cells (reported IC50 <= 1 nM)","ImmunoGen clinical trial protocol NCT02606305"
+pivekimab_sunirine_pvzy_decnupaz,CD123,approved,,,,,,,,0.00083,MOLM-13,"ImmunoGen preclinical data (0.125 ng/mL converted at 150 kDa)"
+sacituzumab_govitecan_trodelvy,Trop-2,approved,,,,,,,,5.0,"multiple epithelial tumor lines (median of 1.95-23.14 nM range)","Cardillo et al. 2011; NCT03964727 protocol"
+tisotumab_vedotin_tivdak,Tissue Factor,approved,,,,,,,,,,

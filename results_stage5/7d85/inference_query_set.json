@@ -1,0 +1,197 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "7d85": {
+            "query_name": "7d85",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "7D85 - heavy chain (from deposited SEQRES)",
+                    "sequence": "EVQLLESGGGLVQPGGSLRLSCAASGFTFSDYDMSWVRQAPGKGLEWVSTIDLDSGSIYYADSVQGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCAKDLHMGPEGPFDYWGQGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTH",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T172725880383Z-fc54a623/paired/c7b7ad9760ff2fa60f3a2866eefe7775cbf43a6f34e5ac33383b7956edf6ac51/fb20c0b70212358f39e5e7edef027cc28df003d8862b84e89388eb5e89110c3e.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T172725880383Z-fc54a623/main/fb20c0b70212358f39e5e7edef027cc28df003d8862b84e89388eb5e89110c3e.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T172725880383Z-fc54a623/template_cache/seq-fb20c0b70212358f39e5e7edef027cc28df003d8862b84e89388eb5e89110c3e.aln-88fc88b4ded18f751d19c4a05bd06f813cce59c66bcee3832149d990f9496868.npz",
+                    "template_entry_chain_ids": [
+                        "7s0e_B",
+                        "6att_B",
+                        "8hhx_D",
+                        "7xcz_B",
+                        "7kfx_B",
+                        "7d85_B",
+                        "7kfv_H",
+                        "7s0d_D",
+                        "8ekf_A",
+                        "7kfy_B",
+                        "7d85_E",
+                        "5aze_B",
+                        "6u8k_H",
+                        "7rxl_B",
+                        "6axk_A",
+                        "6o25_A",
+                        "6zer_E",
+                        "7kf1_J",
+                        "6bqb_B",
+                        "6zer_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "7D85 - light chain (from deposited SEQRES)",
+                    "sequence": "QSVLTQPPSASGTPGQRVTISCSGSSSNIGSNSVSWYQQLPGTAPKLLIYSDNHRPSGVPDRFSGSKSGTSASLAISGLRSEDEADYYCQGWDTSLSGHVFGGGTKLTVLGQPKAAPSVTLFPPSSEELQANKATLVCLISDFYPGAVTVAWKADSSPVKAGVETTTPSKQSNNKYAASSYLSLTPEQWKSHKSYSCQVTHEGSTVEKTVAPTECS",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T172725880383Z-fc54a623/paired/c7b7ad9760ff2fa60f3a2866eefe7775cbf43a6f34e5ac33383b7956edf6ac51/f6d3dca68bfca4dc7a53f1ad498b9633b292058e365639d69e6869a88f7a2b44.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T172725880383Z-fc54a623/main/f6d3dca68bfca4dc7a53f1ad498b9633b292058e365639d69e6869a88f7a2b44.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T172725880383Z-fc54a623/template_cache/seq-f6d3dca68bfca4dc7a53f1ad498b9633b292058e365639d69e6869a88f7a2b44.aln-8ecd4d41f6657c365af0c695e70ed0fa2b08e616c67332d99ae872e0a408ae4b.npz",
+                    "template_entry_chain_ids": [
+                        "7rp2_C",
+                        "5occ_C",
+                        "4fqj_B",
+                        "1adq_B",
+                        "7laa_D",
+                        "7r8u_D",
+                        "2j6e_E",
+                        "4m6n_A",
+                        "7jxe_B",
+                        "6wf0_D",
+                        "6wez_D",
+                        "7sts_F",
+                        "7d85_F",
+                        "4o5l_A",
+                        "6rco_D",
+                        "3d69_A",
+                        "8fbw_B",
+                        "6ss6_G",
+                        "4wuu_D",
+                        "2ig2_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "7D85 chain A - antigen/other (from deposited SEQRES): target for Patritumab deruxtecan (HER3-DXd)",
+                    "sequence": "GIPKACEGTGSGSRFQTVDSSNIDGFVNCTKILGNLDFLITGLNGDPWHKIPALDPEKLNVFRTVREITGYLNIQSWPPHMHNFSVFSNLTTIGGRSLYNRGFSLLIMKNLNVTSLGFRSLKEISAGRIYISANRQLCYHHSLNWTKVLRGPTEERLDIKHNRPRRDCVAEGKVCDPLCSSGGCWGPGPGQCLS",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T172725880383Z-fc54a623/paired/c7b7ad9760ff2fa60f3a2866eefe7775cbf43a6f34e5ac33383b7956edf6ac51/70afa7791fbdc3755c44c6ed9d81a273b0b89409066850c97cc0b686f98413a2.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T172725880383Z-fc54a623/main/70afa7791fbdc3755c44c6ed9d81a273b0b89409066850c97cc0b686f98413a2.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T172725880383Z-fc54a623/template_cache/seq-70afa7791fbdc3755c44c6ed9d81a273b0b89409066850c97cc0b686f98413a2.aln-9df78bb9fd6caede583cbe0842d77c283df07ffafa966d40a0b01935fb912f99.npz",
+                    "template_entry_chain_ids": [
+                        "5o4o_C",
+                        "3p11_C",
+                        "5cus_D",
+                        "5cus_B",
+                        "5cus_C",
+                        "1m6b_A",
+                        "5cus_A",
+                        "1m6b_B",
+                        "7mn5_A",
+                        "7mn8_A",
+                        "4leo_C",
+                        "7d85_D",
+                        "6kbi_A",
+                        "6kbi_B",
+                        "3u2p_A",
+                        "3u7u_A",
+                        "3u9u_F",
+                        "3u9u_E",
+                        "3u7u_F",
+                        "3u7u_E"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T2"
+                    ],
+                    "description": "7D85 chain D - antigen/other (from deposited SEQRES): target for Patritumab deruxtecan (HER3-DXd)",
+                    "sequence": "GIPKACEGTGSGSRFQTVDSSNIDGFVNCTKILGNLDFLITGLNGDPWHKIPALDPEKLNVFRTVREITGYLNIQSWPPHMHNFSVFSNLTTIGGRSLYNRGFSLLIMKNLNVTSLGFRSLKEISAGRIYISANRQLCYHHSLNWTKVLRGPTEERLDIKHNRPRRDCVAEGKVCDPLCSSGGCWGPGPGQCLS",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T172725880383Z-fc54a623/paired/c7b7ad9760ff2fa60f3a2866eefe7775cbf43a6f34e5ac33383b7956edf6ac51/70afa7791fbdc3755c44c6ed9d81a273b0b89409066850c97cc0b686f98413a2.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T172725880383Z-fc54a623/main/70afa7791fbdc3755c44c6ed9d81a273b0b89409066850c97cc0b686f98413a2.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T172725880383Z-fc54a623/template_cache/seq-70afa7791fbdc3755c44c6ed9d81a273b0b89409066850c97cc0b686f98413a2.aln-9df78bb9fd6caede583cbe0842d77c283df07ffafa966d40a0b01935fb912f99.npz",
+                    "template_entry_chain_ids": [
+                        "5o4o_C",
+                        "3p11_C",
+                        "5cus_D",
+                        "5cus_B",
+                        "5cus_C",
+                        "1m6b_A",
+                        "5cus_A",
+                        "1m6b_B",
+                        "7mn5_A",
+                        "7mn8_A",
+                        "4leo_C",
+                        "7d85_D",
+                        "6kbi_A",
+                        "6kbi_B",
+                        "3u2p_A",
+                        "3u7u_A",
+                        "3u9u_F",
+                        "3u9u_E",
+                        "3u7u_F",
+                        "3u7u_E"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

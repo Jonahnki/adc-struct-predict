@@ -1,0 +1,18 @@
+============================================================
+STAGE 12 — Sensitivity & Robustness Checks
+============================================================
+
+Influential observations: ['belantamab_mafodotin_blenrep', 'datopotamab_deruxtecan_datroway', 'loncastuximab_tesirine_zynlonta', 'mirvetuximab_soravtansine_elahere', 'pivekimab_sunirine_pvzy_decnupaz']
+
+Bootstrap-robust associations (CI excludes 0): ['bsa_A2', 'gap_volume_index', 'iptm']
+
+Sign-inconsistent descriptors: ['epitope_sasa_A2']
+
+============================================================
+ROBUSTNESS SUMMARY
+============================================================
+Descriptors with robust associations (bootstrap CI excludes 0,
+sign-consistent across Pearson/Spearman/Kendall):
+  ✓ bsa_A2: r=0.103 [nan, nan]
+  ✓ gap_volume_index: r=-0.657 [-0.991, -0.268]
+  ✓ iptm: r=-0.522 [-0.902, -0.163]

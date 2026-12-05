@@ -1,0 +1,197 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "4jzj": {
+            "query_name": "4jzj",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "4JZJ - heavy chain (from deposited SEQRES)",
+                    "sequence": "EVQLVQSGAEVKKPGESLKISCKGSGYSFTDYYMKWARQMPGKGLEWMGDIIPSNGATFYNQKFKGQVTISADKSISTTYLQWSSLKASDTAMYYCARSHLLRASWFAYWGQGTMVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T170507197407Z-7f5f0ca0/paired/49a7b33826d1f462d835333b8624bd6192099ef6308749499b76c3e5df366301/a368b4768940db0876d6dc81111cd8907cfb2f5114037fe13f042e2c6fca5ea2.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T170507197407Z-7f5f0ca0/main/a368b4768940db0876d6dc81111cd8907cfb2f5114037fe13f042e2c6fca5ea2.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T170507197407Z-7f5f0ca0/template_cache/seq-a368b4768940db0876d6dc81111cd8907cfb2f5114037fe13f042e2c6fca5ea2.aln-aa6ab0679ad129de16df1bbf235f790fcf2750809af2d9863228d33c82043d37.npz",
+                    "template_entry_chain_ids": [
+                        "8hn7_E",
+                        "6ss6_D",
+                        "7n4l_B",
+                        "6dkj_A",
+                        "3nh7_G",
+                        "7pkl_A",
+                        "7zjl_I",
+                        "3hi5_A",
+                        "7kf0_A",
+                        "6my5_A",
+                        "6my4_A",
+                        "5xhv_E",
+                        "8dn6_E",
+                        "6p67_H",
+                        "4hjg_B",
+                        "1fvd_D",
+                        "7fcp_D",
+                        "5xhf_D",
+                        "7t97_G",
+                        "6bah_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "4JZJ - light chain (from deposited SEQRES)",
+                    "sequence": "DIVMTQSPDSLAVSLGERATINCESSQSLLNSGNQKNYLTWYQQKPGQPPKPLIYWASTRESGVPDRFSGSGSGTDFTLTISSLQAEDVAVYYCQNDYSYPYTFGQGTKLEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T170507197407Z-7f5f0ca0/paired/49a7b33826d1f462d835333b8624bd6192099ef6308749499b76c3e5df366301/68917519a1569eb4735b6d3f888f3538b16d8cc3a5e3f92e2fa0acb884d1a50c.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T170507197407Z-7f5f0ca0/main/68917519a1569eb4735b6d3f888f3538b16d8cc3a5e3f92e2fa0acb884d1a50c.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T170507197407Z-7f5f0ca0/template_cache/seq-68917519a1569eb4735b6d3f888f3538b16d8cc3a5e3f92e2fa0acb884d1a50c.aln-cc61c84d7d70eac5db90b7f3706e1ce5cac959f65a460884d2447289a8d24a2b.npz",
+                    "template_entry_chain_ids": [
+                        "4leo_B",
+                        "6pe9_F",
+                        "7k9z_C",
+                        "4nwu_B",
+                        "6pe8_B",
+                        "7kn3_F",
+                        "4jzj_F",
+                        "1za6_G",
+                        "5i1l_C",
+                        "6xkr_B",
+                        "8d48_C",
+                        "4m7l_B",
+                        "7czx_E",
+                        "7ld1_I",
+                        "7sg4_E",
+                        "6azm_C",
+                        "7jln_B",
+                        "6rlm_B",
+                        "5kvd_B",
+                        "7rm3_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "4JZJ chain C - antigen/other (from deposited SEQRES): target for Pivekimab sunirine-pvzy (Decnupaz)",
+                    "sequence": "KEDPNPPITNLRMKAKAQQLTWDLNRNVTDIECVKDADYSMPAVNNSYCQFGAISLCEVTNYTVRVANPPFSTWILFPENSGKPWAGAENLTCWIHDVDFLSCSWAVGPGAPADVQYDLYLNVAKRQQYECLHYKTDAQGTRIGCRFDDISRLSSGSQSSHILVRGRSAAFGIPCTDKFVVFSQIEILTPPNMTAKCNKTHSFMHWKMRSHFNRKFRYELQIQKRMQPVITEQVRDRTSFQLLNPGTYTVQIRARERVYEFLSAWSTPQRFECDQEEGVNTRAWRTS",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T170507197407Z-7f5f0ca0/paired/49a7b33826d1f462d835333b8624bd6192099ef6308749499b76c3e5df366301/5f7341d1c7177e4876c16d003dc0e958b772e8afc9cb17967c56d05ecc230e92.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T170507197407Z-7f5f0ca0/main/5f7341d1c7177e4876c16d003dc0e958b772e8afc9cb17967c56d05ecc230e92.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T170507197407Z-7f5f0ca0/template_cache/seq-5f7341d1c7177e4876c16d003dc0e958b772e8afc9cb17967c56d05ecc230e92.aln-af09dfa1bac96c69efd8ce76bcc6e0baa65cbb9ccd644d31cf759716020a5e6e.npz",
+                    "template_entry_chain_ids": [
+                        "6nmy_A",
+                        "5uv8_C",
+                        "6nmy_B",
+                        "4jzj_B",
+                        "5uv8_A",
+                        "5uwc_A",
+                        "4jzj_A",
+                        "4rs1_A",
+                        "3va2_C",
+                        "6h41_A",
+                        "3qt2_D",
+                        "5e4e_C",
+                        "3bpn_C",
+                        "3lb6_D",
+                        "4nkq_C",
+                        "3bpo_C",
+                        "6dg5_C",
+                        "5m5e_B",
+                        "3qb7_C",
+                        "3qaz_F"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T2"
+                    ],
+                    "description": "4JZJ chain D - antigen/other (from deposited SEQRES): target for Pivekimab sunirine-pvzy (Decnupaz)",
+                    "sequence": "KEDPNPPITNLRMKAKAQQLTWDLNRNVTDIECVKDADYSMPAVNNSYCQFGAISLCEVTNYTVRVANPPFSTWILFPENSGKPWAGAENLTCWIHDVDFLSCSWAVGPGAPADVQYDLYLNVAKRQQYECLHYKTDAQGTRIGCRFDDISRLSSGSQSSHILVRGRSAAFGIPCTDKFVVFSQIEILTPPNMTAKCNKTHSFMHWKMRSHFNRKFRYELQIQKRMQPVITEQVRDRTSFQLLNPGTYTVQIRARERVYEFLSAWSTPQRFECDQEEGVNTRAWRTS",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T170507197407Z-7f5f0ca0/paired/49a7b33826d1f462d835333b8624bd6192099ef6308749499b76c3e5df366301/5f7341d1c7177e4876c16d003dc0e958b772e8afc9cb17967c56d05ecc230e92.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T170507197407Z-7f5f0ca0/main/5f7341d1c7177e4876c16d003dc0e958b772e8afc9cb17967c56d05ecc230e92.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T170507197407Z-7f5f0ca0/template_cache/seq-5f7341d1c7177e4876c16d003dc0e958b772e8afc9cb17967c56d05ecc230e92.aln-af09dfa1bac96c69efd8ce76bcc6e0baa65cbb9ccd644d31cf759716020a5e6e.npz",
+                    "template_entry_chain_ids": [
+                        "6nmy_A",
+                        "5uv8_C",
+                        "6nmy_B",
+                        "4jzj_B",
+                        "5uv8_A",
+                        "5uwc_A",
+                        "4jzj_A",
+                        "4rs1_A",
+                        "3va2_C",
+                        "6h41_A",
+                        "3qt2_D",
+                        "5e4e_C",
+                        "3bpn_C",
+                        "3lb6_D",
+                        "4nkq_C",
+                        "3bpo_C",
+                        "6dg5_C",
+                        "5m5e_B",
+                        "3qb7_C",
+                        "3qaz_F"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

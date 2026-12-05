@@ -1,0 +1,11 @@
+adc_name,target,clinical_status,internalization_rate_pct,internalization_assay,internalization_cell_line,internalization_reference,dar_retention_pct,dar_retention_timepoint_h,dar_retention_reference,ic50_nM,ic50_cell_line,ic50_reference
+belantamab_mafodotin_blenrep,BCMA,approved,,,,,,,,,,
+cmg901,Claudin18.2,clinical,,,,,,,,,,
+datopotamab_deruxtecan_datroway,TROP2,approved,,,,,,,,,,
+db_1305,TROP2,clinical,,,,,,,,,,
+gemtuzumab_ozogamicin_mylotarg,CD33,approved,,,,,,,,,,
+loncastuximab_tesirine_zynlonta,CD19,approved,,,,,,,,,,
+mirvetuximab_soravtansine_elahere,FRalpha_FOLR1,approved,,,,,,,,,,
+pivekimab_sunirine_pvzy_decnupaz,CD123_IL3RA,approved,,,,,,,,,,
+sacituzumab_govitecan_trodelvy,TROP2,approved,,,,,,,,,,
+tisotumab_vedotin_tivdak,Tissue_Factor,approved,,,,,,,,,,

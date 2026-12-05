@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this pipeline or its results, please cite the manuscript."
+title: >-
+  Design-Stage Structural Predictors of Productive Payload Delivery
+  in Antibody-Drug Conjugates: A Cross-Target Retrospective Analysis
+authors:
+  - family-names: Adedeji
+    given-names: John Adeyemo
+    affiliation: "Osun State University Teaching Hospital, Osogbo, Nigeria"
+  - family-names: Awe
+    given-names: Olaitan
+    affiliation: "African Society for Bioinformatics and Computational Biology (ASBCB)"
+type: software
+license: MIT
+date-released: "2026-12-05"
+keywords:
+  - antibody-drug conjugates
+  - structural biology
+  - computational oncology
+  - OpenFold3
+  - drug design
+  - structure prediction

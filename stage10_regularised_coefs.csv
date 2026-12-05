@@ -1,0 +1,6 @@
+descriptor,ridge_coef_std,lasso_coef_std,lasso_selected
+epitope_sasa_A2,0.5143859097454514,0.0,False
+bsa_A2,-0.05137737848985251,0.0,False
+avg_plddt,0.12448453129779952,0.0,False
+gap_volume_index,-0.7635279502612141,-0.12717559852307972,True
+iptm,-0.6710153702021912,0.0,False

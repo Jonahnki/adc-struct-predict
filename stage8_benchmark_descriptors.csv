@@ -1,0 +1,31 @@
+adc_name,source,pdb_id,adc_names_benchmark,bsa_A2,sasa_antibody_A2,sasa_antigen_A2,epitope_sasa_A2,n_paratope_residues,n_epitope_residues,n_interface_contacts,vh_vl_angle_deg,polar_fraction,gap_volume_index,cdr_H1_len,cdr_H2_len,cdr_H3_len,cdr_L1_len,cdr_L2_len,cdr_L3_len,iptm,ptm,sample_ranking_score,avg_plddt,structure_path
+13HA_deposited,deposited_PDB,13HA,Brentuximab vedotin (Adcetris),2172.11,21355.07,6170.57,2723.91,38,38,389,29.77,0.738,4.69,7,5,8,11,7,9,,,,,stage3_structures/13HA.pdb
+13HA_predicted,predicted_OF3_benchmark,13HA,,1552.27,20471.52,8061.62,2318.75,17,21,234,28.4,0.65,6.559,7,5,8,11,7,9,,,,,results_stage5/13ha/13ha/seed_42/13ha_seed_42_sample_5_model.cif
+1JPS_deposited,deposited_PDB,1JPS,Tisotumab vedotin (Tivdak),2886.48,18934.62,11496.32,3689.69,67,48,551,32.83,0.835,4.426,7,5,8,11,7,9,,,,,stage3_structures/1JPS.pdb
+1JPS_predicted,predicted_OF3_benchmark,1JPS,,1923.45,20241.51,13300.32,3256.83,22,23,285,29.74,0.772,6.758,7,5,8,11,7,9,,,,,results_stage5/1jps/1jps/seed_42/1jps_seed_42_sample_5_model.cif
+1N8Z_deposited,deposited_PDB,1N8Z,A166,1545.12,19279.67,30003.43,2480.58,21,22,237,31.5,0.586,6.297,7,5,8,11,7,9,,,,,stage3_structures/1N8Z.pdb
+1N8Z_predicted,predicted_OF3_benchmark,1N8Z,,2636.28,19392.68,31091.0,4943.91,28,33,383,30.15,0.715,6.609,7,5,8,11,7,9,,,,,results_stage5/1n8z/1n8z/seed_42/1n8z_seed_42_sample_1_model.cif
+4JZJ_deposited,deposited_PDB,4JZJ,Pivekimab sunirine-pvzy (Decnupaz),0.0,20223.3,14911.54,,0,0,0,27.89,,,7,5,8,11,7,9,,,,,stage3_structures/4JZJ.pdb
+4JZJ_predicted,predicted_OF3_benchmark,4JZJ,,2104.72,19776.94,17744.21,3469.95,26,24,429,31.7,0.653,6.409,7,5,8,11,7,9,,,,,results_stage5/4jzj/4jzj/seed_42/4jzj_seed_42_sample_2_model.cif
+4ZFO_deposited,deposited_PDB,4ZFO,Belantamab mafodotin (Blenrep),0.0,19418.68,2892.78,,0,0,0,30.03,,,7,5,8,11,7,9,,,,,stage3_structures/4ZFO.pdb
+4ZFO_predicted,predicted_OF3_benchmark,4ZFO,,1340.97,19814.95,4762.32,2048.45,19,14,224,30.69,0.661,6.751,7,5,8,11,7,9,,,,,results_stage5/4zfo/4zfo/seed_42/4zfo_seed_42_sample_2_model.cif
+5LSP_deposited,deposited_PDB,5LSP,Telisotuzumab vedotin (Emrelis),1444.31,19745.62,12210.11,2051.76,25,13,257,33.06,0.728,6.572,7,5,8,11,7,9,,,,,stage3_structures/5LSP.pdb
+5LSP_predicted,predicted_OF3_benchmark,5LSP,,1508.18,19693.01,13287.81,2163.56,23,13,279,31.26,0.728,6.679,7,5,8,11,7,9,,,,,results_stage5/5lsp/5lsp/seed_42/5lsp_seed_42_sample_4_model.cif
+7D85_deposited,deposited_PDB,7D85,Patritumab deruxtecan (HER3-DXd),1889.56,19572.89,10092.87,3238.82,30,26,342,28.29,0.702,6.382,7,5,8,11,7,9,,,,,stage3_structures/7D85.pdb
+7D85_predicted,predicted_OF3_benchmark,7D85,,1726.72,20264.02,9962.19,3084.29,23,23,380,26.45,0.724,6.238,7,5,8,11,7,9,,,,,results_stage5/7d85/7d85/seed_42/7d85_seed_42_sample_2_model.cif
+7O52_deposited,deposited_PDB,7O52,Inotuzumab ozogamicin (Besponsa),1992.34,20165.22,10060.95,3182.39,25,25,322,29.74,0.643,6.306,7,7,12,11,7,9,,,,,stage3_structures/7O52.pdb
+7O52_predicted,predicted_OF3_benchmark,7O52,,1316.32,19886.74,12177.31,1989.36,17,13,239,29.39,0.69,6.896,7,5,8,11,7,9,,,,,results_stage5/7o52/7o52/seed_42/7o52_seed_42_sample_4_model.cif
+7URX_deposited,deposited_PDB,7URX,Loncastuximab tesirine (Zynlonta),1554.92,21649.13,11622.08,2469.65,18,17,185,29.12,0.611,6.621,7,5,8,11,7,9,,,,,stage3_structures/7URX.pdb
+7URX_predicted,predicted_OF3_benchmark,7URX,,1708.46,21114.65,18047.84,3096.68,18,21,254,26.94,0.583,6.666,7,5,8,11,7,9,,,,,results_stage5/7urx/7urx/seed_42/7urx_seed_42_sample_3_model.cif
+7XQ8_deposited,deposited_PDB,7XQ8,Polatuzumab vedotin (Polivy),629.56,47468.27,11582.17,1496.75,7,9,48,28.37,0.5,6.842,7,5,8,9,7,5,,,,,stage3_structures/7XQ8.pdb
+7XQ8_predicted,predicted_OF3_benchmark,7XQ8,,3690.31,42925.03,25207.18,6061.84,48,40,534,31.5,0.654,6.52,7,5,8,11,7,9,,,,,results_stage5/7xq8/7xq8/seed_42/7xq8_seed_42_sample_3_model.cif
+8PWH_deposited,deposited_PDB,8PWH,Trastuzumab deruxtecan (Enhertu); Trastuzumab emtansine (Kadcyla),1624.56,20607.32,33059.22,2550.14,21,18,164,33.38,0.634,6.996,7,5,8,11,7,9,,,,,stage3_structures/8PWH.pdb
+8PWH_predicted,predicted_OF3_benchmark,8PWH,,2631.47,19339.8,32363.46,4228.05,30,29,424,30.47,0.708,6.419,7,5,8,11,7,9,,,,,results_stage5/8pwh/8pwh/seed_42/8pwh_seed_42_sample_1_model.cif
+9KKJ_deposited,deposited_PDB,9KKJ,9MW2821; Enfortumab vedotin (Padcev),1580.96,19511.88,6383.72,2638.46,17,21,221,29.79,0.593,6.451,7,5,8,11,7,9,,,,,stage3_structures/9KKJ.pdb
+9KKJ_predicted,predicted_OF3_benchmark,9KKJ,,1634.41,19602.84,6692.12,2437.74,16,20,280,30.19,0.539,6.292,7,5,8,11,7,9,,,,,results_stage5/9kkj/9kkj/seed_42/9kkj_seed_42_sample_3_model.cif
+9LY5_deposited,deposited_PDB,9LY5,MHB088C; Mirzotamab clezutoclax (ABBV-155),1275.7,19463.69,9639.24,1831.37,21,14,432,31.55,0.468,6.726,7,5,8,11,7,9,,,,,stage3_structures/9LY5.pdb
+9LY5_predicted,predicted_OF3_benchmark,9LY5,,1898.12,19934.37,24836.57,3125.28,27,21,328,31.48,0.625,6.632,7,5,8,11,7,9,,,,,results_stage5/9ly5/9ly5/seed_42/9ly5_seed_42_sample_3_model.cif
+9V2U_deposited,deposited_PDB,9V2U,CMG901; IBI343,1248.23,22676.8,9990.25,1670.27,16,12,117,28.71,0.709,6.307,7,5,8,11,7,9,,,,,stage3_structures/9V2U.pdb
+9V2U_predicted,predicted_OF3_benchmark,9V2U,,1412.34,24046.84,12695.52,1773.55,20,13,231,23.26,0.654,6.16,7,5,8,11,7,9,,,,,results_stage5/9v2u/9v2u/seed_42/9v2u_seed_42_sample_2_model.cif
+9VL2_deposited,deposited_PDB,9VL2,Gemtuzumab ozogamicin (Mylotarg),999.21,19142.17,11277.6,1364.33,13,9,164,30.14,0.384,6.868,7,6,10,11,7,9,,,,,stage3_structures/9VL2.pdb
+9VL2_predicted,predicted_OF3_benchmark,9VL2,,1116.08,19216.66,11330.74,2056.36,13,13,126,30.73,0.571,6.596,7,5,8,11,7,9,,,,,results_stage5/9vl2/9vl2/seed_42/9vl2_seed_42_sample_3_model.cif

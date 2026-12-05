@@ -1,0 +1,40 @@
+{
+  "queries": {
+    "7d85": {
+      "chains": [
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "H"
+          ],
+          "sequence": "EVQLLESGGGLVQPGGSLRLSCAASGFTFSDYDMSWVRQAPGKGLEWVSTIDLDSGSIYYADSVQGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCAKDLHMGPEGPFDYWGQGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTH",
+          "description": "7D85 - heavy chain (from deposited SEQRES)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "L"
+          ],
+          "sequence": "QSVLTQPPSASGTPGQRVTISCSGSSSNIGSNSVSWYQQLPGTAPKLLIYSDNHRPSGVPDRFSGSKSGTSASLAISGLRSEDEADYYCQGWDTSLSGHVFGGGTKLTVLGQPKAAPSVTLFPPSSEELQANKATLVCLISDFYPGAVTVAWKADSSPVKAGVETTTPSKQSNNKYAASSYLSLTPEQWKSHKSYSCQVTHEGSTVEKTVAPTECS",
+          "description": "7D85 - light chain (from deposited SEQRES)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "T"
+          ],
+          "sequence": "GIPKACEGTGSGSRFQTVDSSNIDGFVNCTKILGNLDFLITGLNGDPWHKIPALDPEKLNVFRTVREITGYLNIQSWPPHMHNFSVFSNLTTIGGRSLYNRGFSLLIMKNLNVTSLGFRSLKEISAGRIYISANRQLCYHHSLNWTKVLRGPTEERLDIKHNRPRRDCVAEGKVCDPLCSSGGCWGPGPGQCLS",
+          "description": "7D85 chain A - antigen/other (from deposited SEQRES): target for Patritumab deruxtecan (HER3-DXd)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "T2"
+          ],
+          "sequence": "GIPKACEGTGSGSRFQTVDSSNIDGFVNCTKILGNLDFLITGLNGDPWHKIPALDPEKLNVFRTVREITGYLNIQSWPPHMHNFSVFSNLTTIGGRSLYNRGFSLLIMKNLNVTSLGFRSLKEISAGRIYISANRQLCYHHSLNWTKVLRGPTEERLDIKHNRPRRDCVAEGKVCDPLCSSGGCWGPGPGQCLS",
+          "description": "7D85 chain D - antigen/other (from deposited SEQRES): target for Patritumab deruxtecan (HER3-DXd)"
+        }
+      ]
+    }
+  }
+}

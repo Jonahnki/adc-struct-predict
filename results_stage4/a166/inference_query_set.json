@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "a166": {
+            "query_name": "a166",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "A166 - heavy chain variable region (VH)",
+                    "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFNIKDTYIHWVRQAPGKGLEWVARIYPTNGYTRYADSVKGRFTISADTSKNTAYLQMNSLRAEDTAVYYCSRWGGDGFYAMDYWGQGTLVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T185422424456Z-cb18367e/paired/739337a5ff38a16502e40f07cd098b9a9e7032d25e7b1ec927b080404e7220cf/0b80393d4db273e80aa23acef81e3b9e1bae47c0fd165e96701b6301c27cde31.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T185422424456Z-cb18367e/main/0b80393d4db273e80aa23acef81e3b9e1bae47c0fd165e96701b6301c27cde31.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T185422424456Z-cb18367e/template_cache/seq-0b80393d4db273e80aa23acef81e3b9e1bae47c0fd165e96701b6301c27cde31.aln-ab1b87466d2a797f83e1425de38d545279e4921494c7fd4f0748253196215baa.npz",
+                    "template_entry_chain_ids": [
+                        "5dk3_B",
+                        "5dk3_D",
+                        "1hzh_B",
+                        "6gfe_A",
+                        "6gfe_B",
+                        "6hyg_A",
+                        "1fvd_D",
+                        "6bah_B",
+                        "6my4_A",
+                        "5xhf_D",
+                        "7pkl_A",
+                        "4hjg_B",
+                        "7t97_G",
+                        "6my5_A",
+                        "3pgf_B",
+                        "7zjl_I",
+                        "7kmk_G",
+                        "6b9z_B",
+                        "7kf0_A",
+                        "8dn6_E"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "A166 - light chain variable region (VL)",
+                    "sequence": "DIQMTQSPSSLSASVGDRVTITCRASQDVNTAVAWYQQKPGKAPKLLIYSASFLYSGVPSRFSGSRSGTDFTLTISSLQPEDFATYYCQQHYTTPPTFGQGTKVEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T185422424456Z-cb18367e/paired/739337a5ff38a16502e40f07cd098b9a9e7032d25e7b1ec927b080404e7220cf/0f847c39eaff090a7f9198e71cf17124e1624b165e94e5714a70f50760a63238.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T185422424456Z-cb18367e/main/0f847c39eaff090a7f9198e71cf17124e1624b165e94e5714a70f50760a63238.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T185422424456Z-cb18367e/template_cache/seq-0f847c39eaff090a7f9198e71cf17124e1624b165e94e5714a70f50760a63238.aln-c653a11106b975ca629f7690f120b2ac0ded876becb911371e26c26e380e473d.npz",
+                    "template_entry_chain_ids": [
+                        "1fve_A",
+                        "6oge_D",
+                        "7pkl_B",
+                        "6bi2_D",
+                        "3n85_B",
+                        "7kxj_D",
+                        "2r8s_B",
+                        "7klg_D",
+                        "5xhv_F",
+                        "6u8k_G",
+                        "5bo1_F",
+                        "3r1g_C",
+                        "1tzi_A",
+                        "5e08_B",
+                        "8dp3_B",
+                        "5xhg_A",
+                        "1s78_C",
+                        "1t3f_A",
+                        "2qqn_C",
+                        "4kmt_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "HER2_ERBB2 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MELAALCRWGLLLALLPPGAASTQVCTGTDMKLRLPASPETHLDMLRHLYQGCQVVQGNLELTYLPTNASLSFLQDIQEVQGYVLIAHNQVRQVPLQRLRIVRGTQLFEDNYALAVLDNGDPLNNTTPVTGASPGGLRELQLRSLTEILKGGVLIQRNPQLCYQDTILWKDIFHKNNQLALTLIDTNRSRACHPCSPMCKGSRCWGESSEDCQSLTRTVCAGGCARCKGPLPTDCCHEQCAAGCTGPKHSDCLACLHFNHSGICELHCPALVTYNTDTFESMPNPEGRYTFGASCVTACPYNYLSTDVGSCTLVCPLHNQEVTAEDGTQRCEKCSKPCARVCYGLGMEHLREVRAVTSANIQEFAGCKKIFGSLAFLPESFDGDPASNTAPLQPEQLQVFETLEEITGYLYISAWPDSLPDLSVFQNLQVIRGRILHNGAYSLTLQGLGISWLGLRSLRELGSGLALIHHNTHLCFVHTVPWDQLFRNPHQALLHTANRPEDECVGEGLACHQLCARGHCWGPGPTQCVNCSQFLRGQECVEECRVLQGLPREYVNARHCLPCHPECQPQNGSVTCFGPEADQCVACAHYKDPPFCVARCPSGVKPDLSYMPIWKFPDEEGACQPCPINCTHSCVDLDDKGCPAEQRASPLTSIISAVVGILLVVVLGVVFGILIKRRQQKIRKYTMRRLLQETELVEPLTPSGAMPNQAQMRILKETELRKVKVLGSGAFGTVYKGIWIPDGENVKIPVAIKVLRENTSPKANKEILDEAYVMAGVGSPYVSRLLGICLTSTVQLVTQLMPYGCLLDHVRENRGRLGSQDLLNWCMQIAKGMSYLEDVRLVHRDLAARNVLVKSPNHVKITDFGLARLLDIDETEYHADGGKVPIKWMALESILRRRFTHQSDVWSYGVTVWELMTFGAKPYDGIPAREIPDLLEKGERLPQPPICTIDVYMIMVKCWMIDSECRPRFRELVSEFSRMARDPQRFVVIQNEDLGPASPLDSTFYRSLLEDDDMGDLVDAEEYLVPQQGFFCPDPAPGAGGMVHHRHRSSSTRSGGGDLTLGLEPSEEEAPRSPLAPSEGAGSDVFDGDLGMGAAKGLQSLPTHDPSPLQRYSEDPTVPLPSETDGYVAPLTCSPQPEYVNQPDVRPQPPSPREGPLPAARPAGATLERPKTLSPGKNGVVKDVFAFGGAVENPEYLTPQGGAAPQPHPPPAFSPAFDNLYYWDQDPPERGAPPSTFKGTPTAENPEYLGLDVPV",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T185422424456Z-cb18367e/paired/739337a5ff38a16502e40f07cd098b9a9e7032d25e7b1ec927b080404e7220cf/a5f256fc653515d110f6dd48ad55b8ea21bf6d45af33b7f5c182c6c31455b636.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T185422424456Z-cb18367e/main/a5f256fc653515d110f6dd48ad55b8ea21bf6d45af33b7f5c182c6c31455b636.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T185422424456Z-cb18367e/template_cache/seq-a5f256fc653515d110f6dd48ad55b8ea21bf6d45af33b7f5c182c6c31455b636.aln-e2446746541789ed6b671b4309f4395e923cf7090c197af95f11efd669412929.npz",
+                    "template_entry_chain_ids": [
+                        "6j71_A",
+                        "3b2v_C",
+                        "5x2a_B",
+                        "7zym_A",
+                        "3w32_A",
+                        "6wak_B",
+                        "5gtz_A",
+                        "7zyn_A",
+                        "6jwl_A",
+                        "6wa2_B",
+                        "6s8a_A",
+                        "6jx4_A",
+                        "2r4b_A",
+                        "6s89_A",
+                        "8d76_B",
+                        "2r4b_B",
+                        "2jiu_B",
+                        "2jit_B",
+                        "1m17_A",
+                        "3ika_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

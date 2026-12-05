@@ -1,0 +1,197 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "7xq8": {
+            "query_name": "7xq8",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "7XQ8 - heavy chain (from deposited SEQRES)",
+                    "sequence": "QVQLVQSGGQMKKPGESMRISCRASGYEFIDCTLNWIRLAPGKRPEWMGWLKPRGGAVNYARPLQGRVTMTRDVYSDTAFLELRSLTVDDTAVYFCTRGKNCDYNWDFEHWGRGTPVIVSSGSASAPTLFPLVSCENSPSDTSSVAVGCLAQDFLPDSITFSWKYKNNSDISSTRGFPSVLRGGKYAATSQVLLPSKDVMQGTDEHVVCKVQHPNGNKEKNVPLPVIAELPPKVSVFVPPRDGFFGNPRKSKLICQATGFSPRQIQVSWLREGKQVGSGVTTDQVQAEAKESGPTTYKVTSTLTIKESDWLGQSMFTCRVDHRGLTFQQNASSMCVPDQDTAIRVFAIPPSFASIFLTKSTKLTCLVTDLTTYDSVTISWTRQNGEAVKTHTNISESHPNATFSAVGEASICEDDWNSGERFTCTVTHTDLPSPLKQTISRPKGVALHRPDVYLLPPAREQLNLRESATITCLVTGFSPADVFVQWMQRGQPLSPEKYVTSAPMPEPQAPGRYFAHSILTVSEEEWNTGETYTCVVAHEALPNRVTERTVDKSTEGEVSADEEGFENLWATASTFIVLFLLSLFYSTTVTLFKVK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T174942371483Z-3d4a7f45/paired/1e42dfb73b0735b29e344d951d4d08d2e3cd26a605671940afb9ebd9b30a7bb5/d0f2fa8831c074d743a70d390ffd87b5d9bb4e778be09bfe8f1848be4955e489.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T174942371483Z-3d4a7f45/main/d0f2fa8831c074d743a70d390ffd87b5d9bb4e778be09bfe8f1848be4955e489.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T174942371483Z-3d4a7f45/template_cache/seq-d0f2fa8831c074d743a70d390ffd87b5d9bb4e778be09bfe8f1848be4955e489.aln-7dac00e3349617ec47fd9387dd9f83c80426d5e0bb51e57007eb07f0a4d74631.npz",
+                    "template_entry_chain_ids": [
+                        "7xq8_A",
+                        "8ema_B",
+                        "7xt6_D",
+                        "3chn_E",
+                        "8e4c_A",
+                        "1dee_D",
+                        "1hez_D",
+                        "7s0e_B",
+                        "1hez_B",
+                        "6o25_A",
+                        "6o25_E",
+                        "7s0d_D",
+                        "6o25_B",
+                        "3kdm_B",
+                        "8hhx_D",
+                        "7s0b_A",
+                        "7d85_B",
+                        "8ekf_A",
+                        "6att_B",
+                        "6phg_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "7XQ8 - light chain (from deposited SEQRES)",
+                    "sequence": "EIVLTQSPGTLSLSPGETAIISCRTSQYGSLAWYQQRPGQAPRLVIYSGSTRAAGIPDRFSGSRWGPDYNLTISNLESGDFGVYYCQQYEFFGQGTKVQVDIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T174942371483Z-3d4a7f45/paired/1e42dfb73b0735b29e344d951d4d08d2e3cd26a605671940afb9ebd9b30a7bb5/9eec3f55d538180091d46596491f4710cd4a485f7acd5cd47fbe0e0f7acc353d.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T174942371483Z-3d4a7f45/main/9eec3f55d538180091d46596491f4710cd4a485f7acd5cd47fbe0e0f7acc353d.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T174942371483Z-3d4a7f45/template_cache/seq-9eec3f55d538180091d46596491f4710cd4a485f7acd5cd47fbe0e0f7acc353d.aln-5ca93d9e4c5b0b761791e45b84f770a3e3252990580c065f329f3fb9046dff72.npz",
+                    "template_entry_chain_ids": [
+                        "7xq8_B",
+                        "4s1s_C",
+                        "4olw_C",
+                        "4xvt_C",
+                        "5kzc_F",
+                        "4jkp_C",
+                        "4s1r_C",
+                        "4jdt_C",
+                        "4xmm_H",
+                        "5if0_F",
+                        "4liq_C",
+                        "3n85_B",
+                        "3se9_C",
+                        "4k7p_A",
+                        "2qqn_C",
+                        "5jw5_D",
+                        "6wg0_B",
+                        "6u8d_C",
+                        "6u8k_G",
+                        "7swo_C"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "7XQ8 chain A - antigen/other (from deposited SEQRES): target for Polatuzumab vedotin (Polivy)",
+                    "sequence": "MPGGPGVLQALPATIFLLFLLSAVYLGPGCQALWMHKVPASLMVSLGEDAHFQCPHNSSNNANVTWWRVLHGNYTWPPEFLGPGEDPNGTLIIQNVNKSHGGIYVCRVQEGNESYQQSCGTYLRVRQPPPRPFLDMGEGTKNRIITAEGIILLFCAVVPGTLLLFRKRWQNEKLGLDAGDEYEDENLYEGLNLDDCSMYEDISRGLQGTYQDVGSLNIGDVQLEKPAAAWSHPQFEKGGGSGGGSGGSAWSHPQFEK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T174942371483Z-3d4a7f45/paired/1e42dfb73b0735b29e344d951d4d08d2e3cd26a605671940afb9ebd9b30a7bb5/245f0548718c72b20730008caef17890e0117ccb51447bcd050eaabcf652b907.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T174942371483Z-3d4a7f45/main/245f0548718c72b20730008caef17890e0117ccb51447bcd050eaabcf652b907.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T174942371483Z-3d4a7f45/template_cache/seq-245f0548718c72b20730008caef17890e0117ccb51447bcd050eaabcf652b907.aln-222a1772914b230c1eb44c1d3ce4f79d2d28fce5daa0e622a97c89add9467a5a.npz",
+                    "template_entry_chain_ids": [
+                        "7xq8_E",
+                        "7xt6_A",
+                        "8ema_E",
+                        "4pbx_A",
+                        "2yd9_A",
+                        "7ceg_A",
+                        "4yfg_A",
+                        "5xwu_A",
+                        "5xwt_A",
+                        "5xnp_D",
+                        "6iaa_C",
+                        "5xwu_C",
+                        "5xwt_C",
+                        "5wy8_A",
+                        "4y61_A",
+                        "4yfd_B",
+                        "4yh7_A",
+                        "5z5k_A",
+                        "5noi_A",
+                        "3pxj_D"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T2"
+                    ],
+                    "description": "7XQ8 chain B - antigen/other (from deposited SEQRES): target for Polatuzumab vedotin (Polivy)",
+                    "sequence": "MARLALSPVPSHWMVALLLLLSAEPVPAARSEDRYRNPKGSACSRIWQSPRFIARKRGFTVKMHCYMNSASGNVSWLWKQEMDENPQQLKLEKGRMEESQNESLATLTIQGIRFEDNGIYFCQQKCNNTSEVYQGCGTELRVMGFSTLAQLKQRNTLKDGIIMIQTLLIILFIIVPIFLLLDKDDSKAGMEEDHTYEGLDIDQTATYEDIVTLRTGEVKWSVGEHPGQEAAAWSHPQFEKGGGSGGGSGGSAWSHPQFEK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T174942371483Z-3d4a7f45/paired/1e42dfb73b0735b29e344d951d4d08d2e3cd26a605671940afb9ebd9b30a7bb5/36dafd390899afd91933fbd756b5529b6151ac97ff68a4a92ed3ff7a9c554181.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T174942371483Z-3d4a7f45/main/36dafd390899afd91933fbd756b5529b6151ac97ff68a4a92ed3ff7a9c554181.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T174942371483Z-3d4a7f45/template_cache/seq-36dafd390899afd91933fbd756b5529b6151ac97ff68a4a92ed3ff7a9c554181.aln-68da2a87f27dfd1ac2ffc725a367e0b3a85036a8e6ade3f463b080a592a20c6f.npz",
+                    "template_entry_chain_ids": [
+                        "7wsp_B",
+                        "8e4c_D",
+                        "8ema_F",
+                        "3kg5_B",
+                        "7c01_C",
+                        "7mzg_B",
+                        "6vi1_K",
+                        "7pg8_E",
+                        "4p48_A",
+                        "4k7p_A",
+                        "3eff_C",
+                        "6xc3_C",
+                        "7lm9_C",
+                        "6p3s_J",
+                        "6p3s_T",
+                        "6p3r_D",
+                        "7chp_C",
+                        "7mx8_B",
+                        "6sni_C",
+                        "7mjs_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

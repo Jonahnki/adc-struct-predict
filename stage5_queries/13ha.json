@@ -1,0 +1,32 @@
+{
+  "queries": {
+    "13ha": {
+      "chains": [
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "H"
+          ],
+          "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTLKDNSLHWVRQAPGKGLEWVAEIYSLSHYIGYADSVKGRFTISADTSKNTAYLQMNSLRAEDTAVYYCARLGRDAFYAMDYWGQGTLVTVFNQIQGPSVFPLAPSSKSTSGGTAALGCLVKDYFPGPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTHT",
+          "description": "13HA - heavy chain (from deposited SEQRES)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "L"
+          ],
+          "sequence": "DIQMTQSPSSLSASVGDRVTITCRASQDVNTAVAWYQQKPGKAPKLLIYSASFLYSGVPSRFSGSRSGTDFTLTISSLQPEDFATYYCQQHYTTPPTFGQGTKVEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVSWYVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTQGTTSVTKSFNRGEC",
+          "description": "13HA - light chain (from deposited SEQRES)"
+        },
+        {
+          "molecule_type": "protein",
+          "chain_ids": [
+            "T"
+          ],
+          "sequence": "QRKQCEPDYYLDEADRCTACVTCSRDDLVEKTPCAWNSSRVCECRPGMFCSTSAVNSCARCFFHSVCPAGMIVKFPGTAQKNTVCEPASLVPRGSHHHHHH",
+          "description": "13HA chain A - antigen/other (from deposited SEQRES): target for Brentuximab vedotin (Adcetris)"
+        }
+      ]
+    }
+  }
+}

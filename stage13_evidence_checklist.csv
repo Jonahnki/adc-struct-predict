@@ -1,0 +1,11 @@
+criterion,score,max
+Benchmark RMSD validation,2.0,2
+Quality filtering,2.0,2
+Descriptor coverage,2.0,2
+Outcome data linkage,2.0,2
+Primary regression (internalization),0.0,3
+Secondary analysis (DAR retention),2.0,2
+Within-target subgroup analysis,2.0,2
+Sensitivity / robustness checks,2.0,2
+Sample size adequacy,0.5,1
+Deposited vs predicted concordance,1.0,2

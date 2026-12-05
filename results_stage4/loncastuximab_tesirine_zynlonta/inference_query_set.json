@@ -1,0 +1,139 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "loncastuximab_tesirine_zynlonta": {
+            "query_name": "loncastuximab_tesirine_zynlonta",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Loncastuximab tesirine (Zynlonta) - heavy chain variable region (VH)",
+                    "sequence": "QVQLVQPGAEVVKPGASVKLSCKTSGYTFTSNWMHWVKQAPGQGLEWIGEIDPSDSYTNYNQNFQGKAKLTVDKSTSTAYMEVSSLRSDDTAVYYCARGSNPYYYAMDYWGQGTSVTVSSASTKGPSVFPLAPSSKSTSGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKSCDKTHTCPPCPAPELLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSHEDPEVKFNWYVDGVEVHNAKTKPREEQYNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKALPAPIEKTISKAKGQPREPQVYTLPPSREEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSKLTVDKSRWQQGNVFSCSVMHEALHNHYTQKSLSLSPG",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T205103502367Z-871568b5/paired/beba918d5972eb92e8cd3aee5ff14079b59f20e0a53633336e3b79b1c5cdcfb1/fa275e04bb1104e52e59fcb78aca5ea60ca4426be113767690a8a9b586110d7c.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T205103502367Z-871568b5/main/fa275e04bb1104e52e59fcb78aca5ea60ca4426be113767690a8a9b586110d7c.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T205103502367Z-871568b5/template_cache/seq-fa275e04bb1104e52e59fcb78aca5ea60ca4426be113767690a8a9b586110d7c.aln-3ec9537dd5c4539dbf42c1fae5c61e052d99ecfdfb53892d00307657bab47c8f.npz",
+                    "template_entry_chain_ids": [
+                        "5dk3_B",
+                        "5dk3_D",
+                        "1hzh_B",
+                        "6gfe_A",
+                        "6gfe_B",
+                        "6hyg_A",
+                        "3pgf_B",
+                        "6my4_A",
+                        "1fvd_D",
+                        "6bah_B",
+                        "7kf0_A",
+                        "7pkl_A",
+                        "7zjl_I",
+                        "5xhf_D",
+                        "4hjg_B",
+                        "6my5_A",
+                        "7kmk_G",
+                        "6o3a_B",
+                        "8dn6_E",
+                        "3nh7_G"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Loncastuximab tesirine (Zynlonta) - light chain variable region (VL)",
+                    "sequence": "EIVLTQSPAIMSASPGERVTMTCSASSGVNYMHWYQQKPGTSPRRWIYDTSKLASGVPARFSGSGSGTSYSLTISSMEPEDAATYYCHQRGSYTFGGGTKLEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T205103502367Z-871568b5/paired/beba918d5972eb92e8cd3aee5ff14079b59f20e0a53633336e3b79b1c5cdcfb1/7c1b8fcea3a00f6b8296d01b56eb50de5191618b0bcb0a8896c00903fda3697c.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T205103502367Z-871568b5/main/7c1b8fcea3a00f6b8296d01b56eb50de5191618b0bcb0a8896c00903fda3697c.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T205103502367Z-871568b5/template_cache/seq-7c1b8fcea3a00f6b8296d01b56eb50de5191618b0bcb0a8896c00903fda3697c.aln-f3a226e7bdf6d0cd29d0bb8949d23351608faa28e99e33b3d38217349ca9053f.npz",
+                    "template_entry_chain_ids": [
+                        "6ani_F",
+                        "5umi_D",
+                        "4liq_C",
+                        "6al4_A",
+                        "4x7t_D",
+                        "7kfw_D",
+                        "8cc1_A",
+                        "1tzi_A",
+                        "3iu3_F",
+                        "6wg0_B",
+                        "4n9g_H",
+                        "7kfx_C",
+                        "7kfy_C",
+                        "7chp_C",
+                        "7kxj_D",
+                        "7czu_G",
+                        "7kfv_G",
+                        "7m6d_E",
+                        "6pzf_E",
+                        "1za3_D"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "CD19 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MPPPRLLFFLLFLTPMEVRPEEPLVVKVEEGDNAVLQCLKGTSDGPTQQLTWSRESPLKPFLKLSLGLPGLGIHMRPLAIWLFIFNVSQQMGGFYLCQPGPPSEKAWQPGWTVNVEGSGELFRWNVSDLGGLGCGLKNRSSEGPSSPSGKLMSPKLYVWAKDRPEIWEGEPPCLPPRDSLNQSLSQDLTMAPGSTLWLSCGVPPDSVSRGPLSWTHVHPKGPKSLLSLELKDDRPARDMWVMETGLLLPRATAQDAGKYYCHRGNLTMSFHLEITARPVLWHWLLRTGGWKVSAVTLAYLIFCLCSLVGILHLQRALVLRRKRKRMTDPTRRFFKVTPPPGSGPQNQYGNVLSLPTPTSGLGRAQRWAAGLGGTAPSYGNPSSDVQADGALGSRSPPGVGPEEEEGEGYEEPDSEEDSEFYENDSNLGQDQLSQDGSGYENPEDEPLGPEDEDSFSNAESYENEDEELTQPVARTMDFLSPHGSAWDPSREATSLGSQSYEDMRGILYAAPQLRSIRGQPGPNHEEDADSYENMDNPDGPDPAWGGGGRMGTWSTR",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T205103502367Z-871568b5/paired/beba918d5972eb92e8cd3aee5ff14079b59f20e0a53633336e3b79b1c5cdcfb1/955c8406920379b400b21284c1ef1af93f34653cb8cc11fdf61e3aa84ef2b15e.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T205103502367Z-871568b5/main/955c8406920379b400b21284c1ef1af93f34653cb8cc11fdf61e3aa84ef2b15e.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T205103502367Z-871568b5/template_cache/seq-955c8406920379b400b21284c1ef1af93f34653cb8cc11fdf61e3aa84ef2b15e.aln-64ae976e5ac64d012fbb756d5ae12aefbb93dd01909c9f54915eefc38cd59a03.npz",
+                    "template_entry_chain_ids": [
+                        "6al5_A",
+                        "7jic_A",
+                        "7urx_A",
+                        "5dmg_C",
+                        "5dmg_A",
+                        "5z5k_A",
+                        "7c88_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

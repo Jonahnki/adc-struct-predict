@@ -1,0 +1,21 @@
+adc_name,target,chains_found,status
+Gemtuzumab ozogamicin (Mylotarg),CD33,VH+VL+target,READY — wrote gemtuzumab_ozogamicin_mylotarg.json
+Brentuximab vedotin (Adcetris),CD30,VH+VL+target,READY — wrote brentuximab_vedotin_adcetris.json
+Inotuzumab ozogamicin (Besponsa),CD22,VH+VL+target,READY — wrote inotuzumab_ozogamicin_besponsa.json
+Enfortumab vedotin (Padcev),Nectin-4,VH+VL+target,READY — wrote enfortumab_vedotin_padcev.json
+Belantamab mafodotin (Blenrep),BCMA,VH+VL+target,READY — wrote belantamab_mafodotin_blenrep.json
+Loncastuximab tesirine (Zynlonta),CD19,VH+VL+target,READY — wrote loncastuximab_tesirine_zynlonta.json
+Tisotumab vedotin (Tivdak),Tissue_Factor,VH+VL+target,READY — wrote tisotumab_vedotin_tivdak.json
+Sacituzumab govitecan (Trodelvy),TROP2,VH+VL+target,READY — wrote sacituzumab_govitecan_trodelvy.json
+Mirvetuximab soravtansine (Elahere),FRalpha_FOLR1,VH+VL+target,READY — wrote mirvetuximab_soravtansine_elahere.json
+Datopotamab deruxtecan (Datroway),TROP2,VH+VL+target,READY — wrote datopotamab_deruxtecan_datroway.json
+Telisotuzumab vedotin (Emrelis),cMet_MET,VH+VL+target,READY — wrote telisotuzumab_vedotin_emrelis.json
+Pivekimab sunirine-pvzy (Decnupaz),CD123_IL3RA,VH+VL+target,READY — wrote pivekimab_sunirine_pvzy_decnupaz.json
+A166,HER2_ERBB2,VH+VL+target,READY — wrote a166.json
+Patritumab deruxtecan (HER3-DXd),HER3_ERBB3,VH+VL+target,READY — wrote patritumab_deruxtecan_her3_dxd.json
+DB-1305,TROP2,VH+VL+target,READY — wrote db_1305.json
+Mirzotamab clezutoclax (ABBV-155),B7H3_CD276,VH+VL+target,READY — wrote mirzotamab_clezutoclax_abbv_155.json
+SGN-B6A (sigvotatug vedotin),ITGB6,VH+VL+target,READY — wrote sgn_b6a_sigvotatug_vedotin.json
+MHB088C,B7H3_CD276,none,MISSING — no VH/VL sequence supplied in --fasta
+IBI343,Claudin18.2,none,MISSING — no VH/VL sequence supplied in --fasta
+CMG901,Claudin18.2,VH+VL+target,READY — wrote cmg901.json

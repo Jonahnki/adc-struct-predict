@@ -1,0 +1,152 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "inotuzumab_ozogamicin_besponsa": {
+            "query_name": "inotuzumab_ozogamicin_besponsa",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "H"
+                    ],
+                    "description": "Inotuzumab ozogamicin (Besponsa) - heavy chain variable region (VH)",
+                    "sequence": "EVQLVQSGAEVKKPGASVKVSCKASGYRFTNYWIHWVRQAPGQGLEWIGGINPGNNYATYRRKFQGRVTMTADTSTSTVYMELSSLRSEDTAVYYCTREGYGNYGAWFAYWGQGTLVTVSSASTKGPSVFPLAPCSRSTSESTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTKTYTCNVDHKPSNTKVDKRVESKYGPPCPPCPAPEFLGGPSVFLFPPKPKDTLMISRTPEVTCVVVDVSQEDPEVQFNWYVDGVEVHNAKTKPREEQFNSTYRVVSVLTVLHQDWLNGKEYKCKVSNKGLPSSIEKTISKAKGQPREPQVYTLPPSQEEMTKNQVSLTCLVKGFYPSDIAVEWESNGQPENNYKTTPPVLDSDGSFFLYSRLTVDKSRWQEGNVFSCSVMHEALHNHYTQKSLSLSLGK",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T203248389526Z-8dbf7290/paired/82a76283db4edd7e824d6ad9805fa43512566b292c771a8c95dd1519203d9f26/3091615915990c0e732e052afdf8c3665dc23b9a79762ea25c208f300ad65550.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T203248389526Z-8dbf7290/main/3091615915990c0e732e052afdf8c3665dc23b9a79762ea25c208f300ad65550.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T203248389526Z-8dbf7290/template_cache/seq-3091615915990c0e732e052afdf8c3665dc23b9a79762ea25c208f300ad65550.aln-b91962552f715c1c815c353547ff8a36df119e82ce3ff2a2c1546f8ec028480e.npz",
+                    "template_entry_chain_ids": [
+                        "6gfe_A",
+                        "6gfe_B",
+                        "1igt_B",
+                        "6hyg_A",
+                        "7s0e_B",
+                        "7s0d_D",
+                        "6att_B",
+                        "7rxl_B",
+                        "8ekf_A",
+                        "5aze_B",
+                        "6axk_A",
+                        "6x4t_D",
+                        "7xcz_B",
+                        "8hhx_D",
+                        "7kfx_B",
+                        "6u8k_H",
+                        "7jmx_A",
+                        "7kfy_B",
+                        "7kfv_H",
+                        "4zs6_B"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "L"
+                    ],
+                    "description": "Inotuzumab ozogamicin (Besponsa) - light chain variable region (VL)",
+                    "sequence": "DVQVTQSPSSLSASVGDRVTITCRSSQSLANSYGNTFLSWYLHKPGKAPQLLIYGISNRFSGVPDRFSGSGSGTDFTLTISSLQPEDFATYYCLQGTHQPYTFGQGTKVEIKRTVAAPSVFIFPPSDEQLKSGTASVVCLLNNFYPREAKVQWKVDNALQSGNSQESVTEQDSKDSTYSLSSTLTLSKADYEKHKVYACEVTHQGLSSPVTKSFNRGEC",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T203248389526Z-8dbf7290/paired/82a76283db4edd7e824d6ad9805fa43512566b292c771a8c95dd1519203d9f26/ee317efa94d5ae1e3db87786bc08decd84109c6248691e5ecd210797fdc3925a.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T203248389526Z-8dbf7290/main/ee317efa94d5ae1e3db87786bc08decd84109c6248691e5ecd210797fdc3925a.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T203248389526Z-8dbf7290/template_cache/seq-ee317efa94d5ae1e3db87786bc08decd84109c6248691e5ecd210797fdc3925a.aln-64030d93cf4013d1888e63d8c6203230e2890ac273dd70a7502bcc2c3f3dbec6.npz",
+                    "template_entry_chain_ids": [
+                        "3hr5_E",
+                        "3eyv_A",
+                        "4x7t_D",
+                        "6al4_A",
+                        "7ld1_E",
+                        "7r58_C",
+                        "4yhi_B",
+                        "4hs6_D",
+                        "4lkx_B",
+                        "6l8t_E",
+                        "4k7p_A",
+                        "3n85_B",
+                        "3ncj_A",
+                        "4i77_B",
+                        "6fgb_C",
+                        "8eb2_O",
+                        "6wg1_D",
+                        "7k9z_C",
+                        "7kxj_D",
+                        "1t3f_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "T"
+                    ],
+                    "description": "CD22 - target receptor (full UniProt sequence; trim to extracellular domain before running if full-length includes transmembrane/intracellular regions)",
+                    "sequence": "MHLLGPWLLLLVLEYLAFSDSSKWVFEHPETLYAWEGACVWIPCTYRALDGDLESFILFHNPEYNKNTSKFDGTRLYESTKDGKVPSEQKRVQFLGDKNKNCTLSIHPVHLNDSGQLGLRMESKTEKWMERIHLNVSERPFPPHIQLPPEIQESQEVTLTCLLNFSCYGYPIQLQWLLEGVPMRQAAVTSTSLTIKSVFTRSELKFSPQWSHHGKIVTCQLQDADGKFLSNDTVQLNVKHTPKLEIKVTPSDAIVREGDSVTMTCEVSSSNPEYTTVSWLKDGTSLKKQNTFTLNLREVTKDQSGKYCCQVSNDVGPGRSEEVFLQVQYAPEPSTVQILHSPAVEGSQVEFLCMSLANPLPTNYTWYHNGKEMQGRTEEKVHIPKILPWHAGTYSCVAENILGTGQRGPGAELDVQYPPKKVTTVIQNPMPIREGDTVTLSCNYNSSNPSVTRYEWKPHGAWEEPSLGVLKIQNVGWDNTTIACAACNSWCSWASPVALNVQYAPRDVRVRKIKPLSEIHSGNSVSLQCDFSSSHPKEVQFFWEKNGRLLGKESQLNFDSISPEDAGSYSCWVNNSIGQTASKAWTLEVLYAPRRLRVSMSPGDQVMEGKSATLTCESDANPPVSHYTWFDWNNQSLPYHSQKLRLEPVKVQHSGAYWCQGTNSVGKGRSPLSTLTVYYSPETIGRRVAVGLGSCLAILILAICGLKLQRRWKRTQSQQGLQENSSGQSFFVRNKKVRRAPLSEGPHSLGCYNPMMEDGISYTTLRFPEMNIPRTGDAESSEMQRPPPDCDDTVTYSALHKRQVGDYENVIPDFPEDEGIHYSELIQFGVGERPQAQENVDYVILKH",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ligand_name": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": [
+                        "output/msas/msa-root-20261204T203248389526Z-8dbf7290/paired/82a76283db4edd7e824d6ad9805fa43512566b292c771a8c95dd1519203d9f26/02a7fa9f4745cdff0335db445a7b4b1a7829e9bb3f6a0771bea04ed6d49fc3cb.npz"
+                    ],
+                    "main_msa_file_paths": [
+                        "output/msas/msa-root-20261204T203248389526Z-8dbf7290/main/02a7fa9f4745cdff0335db445a7b4b1a7829e9bb3f6a0771bea04ed6d49fc3cb.npz"
+                    ],
+                    "template_alignment_file_path": "output/openfold3_intermediates/template_data/msa-root-20261204T203248389526Z-8dbf7290/template_cache/seq-02a7fa9f4745cdff0335db445a7b4b1a7829e9bb3f6a0771bea04ed6d49fc3cb.aln-b2ee98c26aa3681aebfdec196f2a40f44e9c60126c92757e98af1b83cc03c8ae.npz",
+                    "template_entry_chain_ids": [
+                        "5vkj_A",
+                        "5vkm_A",
+                        "5vl3_A",
+                        "5vl3_C",
+                        "5vl3_B",
+                        "5vl3_D",
+                        "1e07_A",
+                        "3b43_A",
+                        "5lf5_A",
+                        "5lfu_A",
+                        "3dmk_A",
+                        "6iaa_C",
+                        "3dmk_C",
+                        "7ok5_B",
+                        "7ok5_A",
+                        "7ol4_C",
+                        "7ol4_D",
+                        "5lfv_B",
+                        "5o5g_A",
+                        "5lfv_A"
+                    ],
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}
